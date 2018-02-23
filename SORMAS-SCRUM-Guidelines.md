@@ -1,6 +1,6 @@
 ## Working with Issues
 
-### DoD - Definition of Ready
+### DoR - Definition of Ready
 An issue has to fullfill the following criteria in order to be "ready":
 
 - [ ] short and concise name  
