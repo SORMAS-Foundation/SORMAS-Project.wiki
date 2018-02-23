@@ -1,6 +1,6 @@
-# Working with Issues
+## Working with Issues
 
-## DoD - Definition of Ready
+### DoD - Definition of Ready
 An issue has to fullfill the following criteria in order to be "ready":
 
 - [ ] short and concise name  
@@ -15,7 +15,7 @@ Preferably in the form of a User Story:
 
 Note: Before the issue is implemented a list of tasks that need to be done will be created. This is not needed for the defition of ready, though.
 
-## DoD - Definition of Done
+### DoD - Definition of Done
 An issue that has been implemented/done has to fullfill the following criteria in order to be "done":
 
 - [ ] all acceptance criteria need to be fullfilled
