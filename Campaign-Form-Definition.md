@@ -1,11 +1,11 @@
 ## Campaign Form Definition
-The Campaign module of SORMAS supports forms that can be defined using JSON and that are dynamically built based on these definitions. As there currently is no user interface to save these definitions, they need to be manually added to the *campaignforms* table in the database.
+The Campaign module of SORMAS supports forms that can be defined using JSON and that are dynamically built based on these definitions. As there currently is no user interface to save these definitions, they need to be manually added to the *campaignforms* table in the database:
 
 ```
-INSERT INTO campaignforms(id, uuid, changedate, creationdate, languagecode)
+INSERT INTO campaignforms(id, uuid, changedate, creationdate, languagecode, formid, formname)
 	VALUES (nextval('entity_seq'), overlay(overlay(overlay(
 		substring(upper(REPLACE(CAST(CAST(md5(CAST(random() AS text) || CAST(clock_timestamp() AS text)) AS uuid) AS text), '-', '')), 0, 30) 
-		placing '-' from 7) placing '-' from 14) placing '-' from 21), now(), now(), 'en');
+		placing '-' from 7) placing '-' from 14) placing '-' from 21), now(), now(), 'en', '???', '???');
 ```
 
 A basic campaign form definition containing two fields would look like this and need to be inserted into the 'campaignformelements' column.
