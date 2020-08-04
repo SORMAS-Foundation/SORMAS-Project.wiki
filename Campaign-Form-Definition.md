@@ -41,6 +41,9 @@ The ID of the field that is used to reference it in other fields and to provide 
 #### "caption"
 The default caption for the field. Supports basic HTML tags, e.g. headline tags, line breaks, bold, italic, underline, etc.
 
+#### "important"
+Flags important fields that should be entered by the users and are shown in the overview list of campaign form data. (e.g. "important": true)
+
 #### "styles"
 Optional attribute that can be used to change the visual appearance of the field. Multiple styles can be specified at once. The expected notation is `["style1", "style2"]`. 
 Campaign forms use a grid system with 12 columns. By default, text and number fields take 4 columns (so 1/3rd of the width) and yes-no fields take the full width of a row.
@@ -91,7 +94,8 @@ An example JSON definition to collect data on missed children for vaccination ca
 	"type": "number",
 	"id": "childrenLivingInHouses",
 	"caption": "Number of < 5 years children living in houses",
-	"styles": ["row", "col-3"]
+	"styles": ["row", "col-3"],
+	"important": true
 }, {
 	"type": "number",
 	"id": "childrenVaccinatedRecall",
@@ -118,7 +122,8 @@ An example JSON definition to collect data on missed children for vaccination ca
 	"type": "number",
 	"id": "missedChildren",
 	"caption": "Total number of missed children (based on recall and FM)",
-	"styles": ["row"]
+	"styles": ["row"],
+	"important": true
 }, {
 	"type": "label",
 	"id": "missedChildrenNumbers",
@@ -186,7 +191,8 @@ An example JSON definition to collect data on missed children for vaccination ca
 }, {
 	"type": "yes-no",
 	"id": "poorlyCoveredArea",
-	"caption": "Poorly covered area (2 or more children missed based on finger mark)?"
+	"caption": "Poorly covered area (2 or more children missed based on finger mark)?",
+	"important": true
 }, {
 	"type": "yes-no",
 	"id": "missedArea",
