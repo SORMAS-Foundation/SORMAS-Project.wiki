@@ -72,3 +72,14 @@ The corresponding definition of the *campaignseriestotal* column would look like
 ```
 
 As you can see, only a *formId*, no *fieldId* is needed in this case. With this definition, the percentage diagram will display in how many out of the total number of existing forms of this type the field defined above has been set to the reference value, also defined above.
+
+### Using population data
+
+You can also rely on population data as reference value for percentage diagrams.
+In order for this to work you have to import population data for regions and districts into the system using the population view in the SORMAS configuration user interface.
+
+```
+[
+  {"populationGroup":"AGE_0_4"}
+]
+```
