@@ -18,12 +18,12 @@ A basic example of a diagram definition (*campaigndiagramseries*) would look lik
 ```
 [
   {"fieldId": "firstField", "formId": "exampleForm"},
-  {"fieldId": "secondField", "formId": "exampleForm"},
+  {"fieldId": "secondField", "formId": "exampleForm", "caption": "short caption"},
   {"fieldId": "thirdField", "formId": "exampleForm"}
 ]
 ```
 
-This diagram would display three series, one for each defined *fieldId*. The *fieldId* needs to match the ID of one of the fields specified in the JSON definition of the campaign form referenced in *formId*.
+This diagram would display three series, one for each defined *fieldId*. The *fieldId* needs to match the ID of one of the fields specified in the JSON definition of the campaign form referenced in *formId*. Furthermore, it is possible to specify an optional *caption* that will be used to provide a shorter name that is displayed in the chart.
 
 In addition, it is possible to define stacks that individual series should belong to. The extended example would look like this:
 
