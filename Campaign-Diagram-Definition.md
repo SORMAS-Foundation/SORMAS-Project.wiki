@@ -37,6 +37,17 @@ In addition, it is possible to define stacks that individual series should belon
 
 The first two fields would now be shown in one stack, while the third field would be moved to a second stack. The name of the stack is also the text that is displayed in the diagram.
 
+It is also possible to define specific colors for the series. The extended example would look like this:
+
+```
+[
+  {"fieldId": "firstField", "formId": "exampleForm", "stack": "Stack 1", "color":"#003300"},
+  {"fieldId": "secondField", "formId": "exampleForm", "stack": "Stack 2", "color":"#FF00FF"},
+  {"fieldId": "thirdField", "formId": "exampleForm", "stack": "Stack 3", "color":"#000000"}
+]
+```
+The color should be defined as rgb using hexadecimal color codes (e.g. #FF0000 is red, see https://www.w3schools.com/colors/colors_picker.asp).
+
 ## Percentage Diagrams
 A basic example of the definition of a diagram showing percentages (*campaignseriestotal*) would look like this:
 
