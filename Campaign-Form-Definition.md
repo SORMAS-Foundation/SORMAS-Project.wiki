@@ -57,6 +57,54 @@ The supported values are:
 #### "dependingOn" and "dependingOnValues"
 Allows to make the visibility of the field conditional on the value of another field in the same form. *dependingOn* expects the ID of the other field, *dependingOnValues* expects a list of values. If the field specified in *dependingOn* contains one of these values, the field for which this attribute is specified is made visible; otherwise it's hidden. The expected notation for *dependingOnValues* is `["dependingOnValues": ["yes"]`.
 
+#### "expression"
+Campaign data forms can also have fields (`expression="... SpEL expression ..."`) that are calculated based on the number 
+entered for e.g. "Missed children based on recall" (>=2) and "Number of houses team did not visit" (>=2).
+An expression can contain math operators (+, -, ..) and logic operators (e.g. ''missedChrildren > 2'').
+```
+[
+  {
+	"type": "number",
+	"id": "missedChildren",
+	"caption": "Total number of missed children (based on recall and FM)",
+	"styles": ["row"],
+	"important": true
+  },
+  {
+	"type": "number",
+	"id": "teamDidNotVisit",
+	"caption": "Not visited by team",
+	"styles": ["col-6"]
+  },
+  {
+	"type": "yes-no",
+	"id": "poorlyCoveredArea",
+        "expression": "missedChildren > 2 and teamDidNotVisit >= 2",
+	"caption": "Poorly covered area (2 or more children missed based on finger mark)?",
+	"important": true
+  }
+]
+```
+
+```
+[
+  {
+	"type": "number",
+	"id": "childrenSeenByMonitor",
+	"caption": "Number of < 5 years children seen by the monitor",
+	"styles": ["row", "col-3"]
+  },
+  {
+	"type": "number",
+	"id": "childrenFingerMarking",
+        "expression": "childrenSeenByMonitor + 5",
+	"caption": "Number of < 5 years children seen with finger marking by monitor",
+	"styles": ["row", "col-3"]
+  }
+]
+```
+See [Spring Expression Language (SpEL)](https://docs.spring.io/spring-framework/docs/5.3.2/reference/html/core.html#expressions-operators) for more information.
+
 ### Translations
 Campaign forms can be translated to every language that is supported by SORMAS. To do this, JSON needs to be specified in the *campaignformtranslations* column. A basic translation definition would look like this:
 
