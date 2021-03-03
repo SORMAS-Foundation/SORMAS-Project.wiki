@@ -94,3 +94,36 @@ In order for this to work you have to import population data for regions and dis
   {"populationGroup":"AGE_0_4"}
 ]
 ```
+
+### Translations
+Campaign diagrams can be translated to every language that is supported by SORMAS. To do this, JSON needs to be specified in the *campaigndiagramtranslations* column. A basic translation definition would look like this:
+
+```
+[
+  {
+    "languageCode": "de_DE",
+    "diagramCaption": "German translation of diagram caption",
+    "stackCaptions": [
+      {
+        "elementId": "firstStackName",
+        "caption": "German translation of first stack caption"
+      },
+      {
+        "elementId": "secondStackName",
+        "caption": "German translation of second stack caption"
+      }
+    ],
+    "seriesNames": [
+      {
+        "elementId": "formIdfirstFieldId",
+        "caption": "German translation of first series name"
+      },
+      {
+        "elementId": "formIdsecondFieldId",
+        "caption": "German translation of second series name"
+      }
+    ]
+  }
+]
+```
+The **languageCode** attribute defines the locale the translation is for and needs to match one of the locales supported by SORMAS. The **diagramCaption** attribute is the translation of the diagram caption. The **stackCaptions** and **seriesNames** attributes expect a list of translations, each of which need to specify an **elementId** and a **caption**. For **stackCaptions** the **elementId** is the stack name, while for **seriesNames** is obtained by concatenating *formId* and *fieldId*, which are the ids of the form and of the translated field in the form. The translated **caption** supports basic HTML elements.
