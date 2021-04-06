@@ -12,3 +12,6 @@ Welcome to the SORMAS GitHub Wiki!
 * [Creating form definitions for campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-form-definitions-for-campaigns)
 * [Creating diagram definitions for campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-diagram-definitions-for-campaigns)
 * [Configuring a server purely for campaign management](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Configuring-a-server-purely-for-campaign-management)
+
+## Processes
+* [Creating a Release](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Release-Workflow)
