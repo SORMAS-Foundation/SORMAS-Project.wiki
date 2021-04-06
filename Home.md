@@ -1,17 +1,17 @@
 Welcome to the SORMAS GitHub Wiki!
 
 ## Server Customization
-* [Adding disease variants to a SORMAS server](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-disease-variants-to-a-SORMAS-server)
-* [Creating a SORMAS2SORMAS certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
+* [Adding Disease Variants to a SORMAS Server](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-Disease-Variants-to-a-SORMAS-Server)
+* [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
 
 ## Development Guides
-* [Adding a new disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-new-disease)
-* [Adding a new field to an entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-new-field-to-an-entity)
+* [Adding a New Disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Disease)
+* [Adding a New Field to an Entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Field-to-an-Entity)
 
 ## Campaign Management
-* [Creating form definitions for campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-form-definitions-for-campaigns)
-* [Creating diagram definitions for campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-diagram-definitions-for-campaigns)
-* [Configuring a server purely for campaign management](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Configuring-a-server-purely-for-campaign-management)
+* [Creating Form Definitions for Campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Form-Definitions-for-Campaigns)
+* [Creating Diagram Definitions for Campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Diagram-Definitions-for-Campaigns)
+* [Configuring a Server Purely for Campaign Management](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Configuring-a-Server-Purely-for-Campaign-Management)
 
 ## Processes
 * [Creating a Release](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Release-Workflow)
