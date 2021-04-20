@@ -10,6 +10,9 @@ https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/SERVER_CUSTO
 ## Custom download files in about section
 https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/SERVER_CUSTOMIZATION.md#custom-download-files-in-about-section
 
+## Customizing the name and icon of the android app
+https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizing-the-name-and-icon-of-the-Android-app
+
 ## Feature configuration
 https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/SERVER_CUSTOMIZATION.md#feature-configuration
 You will need to enabled the following two features:
