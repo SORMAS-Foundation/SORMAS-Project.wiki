@@ -1,5 +1,3 @@
-## Customizing the name and icon of the Android app
-
 **This section is relevant for systems that are using the custom branding and also want to have the Android app customized.**
 
 Unfortunately it is not possible (and allowed) to change the name or icon of an Android app without adjusting the provided information and resources contained in the APK file. This means it is not possible to change both at runtime based on information provided by the backend (e.g. configures in sormas.properties), as we do for the SORMAS web application.
