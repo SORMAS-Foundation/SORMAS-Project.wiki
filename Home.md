@@ -3,6 +3,7 @@ Welcome to the SORMAS GitHub Wiki!
 ## Server Customization
 * [Adding Disease Variants to a SORMAS Server](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-Disease-Variants-to-a-SORMAS-Server)
 * [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
+* [Customizing the Name and Icon of the Android App](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizing-the-Name-and-Icon-of-the-Android-App)
 
 ## Development Guides
 * [Adding a New Disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Disease)
