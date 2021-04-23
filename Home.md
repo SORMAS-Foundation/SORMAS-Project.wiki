@@ -15,4 +15,5 @@ Welcome to the SORMAS GitHub Wiki!
 * [Configuring a Server Purely for Campaign Management](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Configuring-a-Server-Purely-for-Campaign-Management)
 
 ## Processes
+* [SORMAS Sprint Process](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/SORMAS-Sprint-Process)
 * [Creating a Release](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Release-Workflow)
