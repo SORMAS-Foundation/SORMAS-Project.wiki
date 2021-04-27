@@ -1,5 +1,19 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
+## Table of Contents
+* [Country Settings](#country-settings)
+* [Mobile Application](#mobile-application)
+* [File Paths](#file-paths)
+* [Server Settings](#server-settings)
+* [Communication and Notifications](#communication-and-notifications)
+* [Custom Branding](#custom-branding)
+* [Authentication](#authentication)
+* [Geocoding Service](#geocoding-service)
+* [SORMAS2SORMAS Interface](#sormas2sormas-interface)
+* [SurvNet Interface](#survnet-interface)
+* [Symptom Journals and Patient Diaries](#symptom-journals-and-patient-diaries)
+* [DEMIS Interface](#demis-interface)
+
 ## Country Settings
 
 **`country.locale`**
@@ -165,7 +179,7 @@ Replacement for empty variables in generated documents.
 
 *Default: ./.*
 
-## Communication & Notifications
+## Communication and Notifications
 
 **`email.sender.address`**
 
@@ -305,11 +319,7 @@ URL of the SurvNet Gateway. Leaving this empty will disable all features related
 
 *Example: ht<span>tps://</span>localhost:8080/survnet/rest/admin*
 
-## Symptom Journals/Patient Diaries
-
-**`interface.pia.url`**
-
-Website that is displayed inside an iFrame to create a PIA user account for a contact person. If left empty, the button to open the website will not be visible.
+## Symptom Journals and Patient Diaries
 
 ### Symptom Journals (e.g. PIA)
 
