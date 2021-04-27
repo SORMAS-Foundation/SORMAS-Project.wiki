@@ -1,5 +1,13 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
+## Table of Contents
+
+* [Feature Modules](#feature-modules)
+* [Feature Extensions](#feature-extensions)
+* [Additional Features](#additional-features)
+* [Notification Configurations](#notification-configurations)
+* [Task Generation Configurations](#task-generation-configurations)
+
 ## Feature Modules
 
 All of these feature configurations can be used to completely enable or disable a feature module in SORMAS for all users.
