@@ -1,0 +1,165 @@
+This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
+
+## Feature Modules
+
+All of these feature configurations can be used to completely enable or disable a feature module in SORMAS for all users.
+
+**`AGGREGATE_REPORTING`**
+
+Enables/disables the mSERS module that allows to collect the numbers of cases for diseases for which case-based surveillance has been disabled.
+
+**`CAMPAIGNS`**
+
+Enables/disables the campaigns module that allows to create and maintain vaccination campaigns.
+
+**`CASE_SURVEILANCE`**
+
+Enables/disables the case surveillance module that is the core of SORMAS and is used to create and maintain disease cases.
+
+**`CLINICAL_MANAGEMENT`**
+
+Enables/disables the clinical management module that allows authorized users to document prescriptions and therapies as well as clinical visits for cases.
+
+**`CONTACT_TRACING`**
+
+Enables/disables the contact management module that allows to create and maintain contact events.
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+**`EVENT_SURVEILLANCE`**
+
+Enables/disables the event management module that allows to create and maintain events and their associated event participants.
+
+**`SAMPLES_LAB`**
+
+Enables/disables the laboratory module that allows to create and maintain samples, pathogen tests and, if configured, lab messages.
+
+*This feature requires either CASE_SURVEILANCE or EVENT_SURVEILLANCE to be enabled*
+
+**`TASK_MANAGEMENT`**
+
+Enables/disables the task management module that allows to (manually or automatically) create tasks, assign them to users, and track their status.
+
+**`WEEKLY_REPORTING`**
+
+Enables/disables the weekly reports that can be submitted by users of the mobile app to confirm the number of cases they have created over the course of a week.
+
+## Feature Extensions
+
+These feature configurations extend one of the feature modules with additional functionality.
+
+**`ASSIGN_TASKS_TO_HIGHER_LEVEL`**
+
+Allows users to assign tasks to other users with a higher jurisdiction, e.g. users on district level to assign tasks to users on region level as long as that region contains their district.
+
+*This feature requires the TASK_MANAGEMENT feature to be enabled*
+
+**`CASE_FOLLOWUP`**
+
+Enables/disables the creation and management of follow-up visits for cases, similar to those of contacts.
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+**`DOCUMENTS`**
+
+Allows users to upload documents to cases, contacts, events and event actions (if those features are enabled).
+
+*This feature requires either CASE_SURVEILANCE or EVENT_SURVEILLANCE to be enabled*
+
+**`EVENT_GROUPS`**
+
+Allows users to group events for organizational purposes.
+
+*This feature requires the EVENT_SURVEILLANCE feature to be enabled*
+
+**`LAB_MESSAGES`**
+
+Enables/disables receiving and processing lab messages from an external laboratory information and management system.
+
+*This feature requires the SAMPLES_LAB feature to be enabled*
+
+**`MANUAL_EXTERNAL_MESSAGES`**
+
+Allows users to send manual SMS messages to case persons if the SMS client has been configured.
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+**`NATIONAL_CASE_SHARING`**
+
+Allows users to share cases with all users of the system that have access to the case surveillance module, independent of their jurisdiction and the jurisdiction of the cases.
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+**`SURVEILLANCE_REPORTS`**
+
+Allows users to document the sources of case reports in more detail.
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+## Additional Features
+
+These feature configurations extend SORMAS with additional logic that is not directly related to one of the main modules.
+
+**`GDPR_CONSENT_POPUP`**
+
+Displays a popup that asks users to consent to the GDPR when they log into the web app and haven't accepted the terms yet.
+
+**`INFRASTRUCTURE_TYPE_AREA`**
+
+Enables/disables the additional infrastructure type "Area" above regions that is currently only used in the Campaigns module.
+
+**`OUTBREAKS`**
+
+Allows authorized users to document per disease which districts are currently in an outbreak situation. This currently is purely a documentary feature and does not have any further influence on the system.
+
+**`PERSON_MANAGEMENT`**
+
+Enables/disables a dedicated person directory that allows to view and manage persons independent of their related cases, contacts or event participants.
+
+*This feature requires either CASE_SURVEILANCE or EVENT_SURVEILLANCE to be enabled*
+
+## Notification Configurations
+
+These features control for which types of events email and SMS notifications are sent out to responsible users.
+
+**`EVENT_GROUPS_MODIFICATION_NOTIFICATIONS`**
+
+Enables/disables the sending of email and SMS notifications to responsible users when events are added to or removed from event groups.
+
+*This feature requires the EVENT_GROUPS feature to be enabled*
+
+**`EVENT_PARTICIPANT_CASE_CONFIRMED_NOTIFICATIONS`**
+
+Enables/disables the sending of email and SMS notifications to responsible users when a case resulting from an event participant has been confirmed.
+
+*This feature requires the EVENT_SURVEILLANCE feature to be enabled*
+
+**`TASK_NOTIFICATIONS`**
+
+Enables/disables the sending of email and SMS notifications when tasks assigned to users are supposed to be started or are overdue. 
+
+*This feature requires the TASK_MANAGEMENT feature to be enabled*
+
+**`OTHER_NOTIFICATIONS`**
+
+Enables/disables the sending of email and SMS notifications that are not related to any of the more specific notification features above.
+
+## Task Generation Configurations
+
+These features control which task types are automatically generated by the system if certain conditions are met. All of these features require the TASK_MANAGEMENT feature to be enabled.
+
+**`TASK_GENERATION_CASE_SURVEILANCE`**
+
+Enables/disables the automatic generation of tasks related to case surveillance, e.g. case investigation tasks when cases are created.
+
+**`TASK_GENERATION_CONTACT_TRACING`**
+
+Enables/disables the automatic generation of tasks related to contact management, e.g. daily follow-up tasks for active contacts.
+
+**`TASK_GENERATION_EVENT_SURVEILLANCE`**
+
+Enables/disables the automatic generation of tasks related to event management.
+
+**`TASK_GENERATION_GENERAL`**
+
+Enables/disables the automatic generation of all tasks that are not related to any of the more specific task generation features above, e.g. weekly report generation tasks.
