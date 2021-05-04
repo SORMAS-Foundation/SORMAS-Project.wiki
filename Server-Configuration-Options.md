@@ -143,7 +143,7 @@ Number of days after which system events are deleted from the database. An examp
 
 **`namesimilaritythreshold`**
 
-The similarity threshold after which two names are identified as similar enough to consider them for duplicate detection. The default value should work for most servers. If you need to change it, please change it carefully as slightly higher or lower values already lead to significant differences. The "D" after the number is required and specified that it is a decimal number.
+The similarity threshold after which two names are identified as similar enough to consider them for duplicate detection.  The higher the value, the more restrictive the similarity search. The default value should work for most servers. If you need to change it, please change it carefully as slightly higher or lower values already lead to significant differences. The "D" after the number is required and specified that it is a decimal number.
 
 *Default: 0.65D*  
 *Possible Values: 0.0D - 1.0D*
