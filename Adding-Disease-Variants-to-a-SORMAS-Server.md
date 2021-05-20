@@ -1,6 +1,8 @@
+**Caution:** This guide is outdated starting with SORMAS 1.60.0. Disease variants are now stored in the new `customizableenum` table instead. Please read the [Customizable Enumerations](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizable-Enumerations) Wiki article to learn how to add disease variants using the new table.
+
 ## Introduction
 
-This guide explains how to add a new disease variant to SORMAS.
+This guide explains how to add a new disease variant to SORMAS prior to 1.60.0.
 
 ## Preparation of the data
 
