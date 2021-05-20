@@ -1,5 +1,8 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
+## Recent Changes
+* (2021/05/20) Added `DOCUMENTS_MULTI_UPLOAD` and various `VIEW_TAB_XXX` feature configurations
+
 ## Table of Contents
 
 * [Feature Modules](#feature-modules)
@@ -74,6 +77,12 @@ Allows users to upload documents to cases, contacts, events and event actions (i
 
 *This feature requires either CASE_SURVEILANCE or EVENT_SURVEILLANCE to be enabled*
 
+**`DOCUMENTS_MULTI_UPLOAD`**
+
+llows users to upload multiple documents to cases, contacts, events or event actions at once. Disabling this feature might be necessary if multi-upload is not working due to server configurations.
+
+*This feature requires the DOCUMENTS feature to be enabled*
+
 **`EVENT_GROUPS`**
 
 Allows users to group events for organizational purposes.
@@ -103,6 +112,12 @@ Allows users to share cases with all users of the system that have access to the
 Allows users to document the sources of case reports in more detail.
 
 *This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+**`VIEW_TAB_CASES_HOSPITALIZATION` `VIEW_TAB_CASES_SYMPTOMS` `VIEW_TAB_CASES_EPIDEMIOLOGICAL_DATA` `VIEW_TAB_CASES_THERAPY` `VIEW_TAB_CASES_FOLLOW_UP` `VIEW_TAB_CASES_CLINICAL_COURSE` `VIEW_TAB_CONTACTS_EPIDEMIOLOGICAL_DATA` `VIEW_TAB_CONTACTS_FOLLOW_UP_VISITS`**
+
+Disabling these feature configurations will hide the respective tabs from the case/contact views in the web and mobile app.
+
+*These feature require either the CASE_SURVEILANCE or the CONTACT_TRACING feature to be enabled*
 
 ## Additional Features
 
