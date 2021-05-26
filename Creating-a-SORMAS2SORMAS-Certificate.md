@@ -17,7 +17,7 @@ See [Installing Java](SERVER_SETUP.md#java-11)
 
 1. Run ``bash ./s2s-generate-cert.sh``
 2. If the ``SORMAS2SORMAS_DIR`` environment variable is not available, the script will search for ``/opt/sormas2sormas`` by default.
-If it is not found there, you will be prompted to provide the pat to the *sormas2sormas* directory.
+If it is not found there, you will be prompted to provide the paht to the *sormas2sormas* directory.
 3. If the ``SORMAS_DOMAIN_DIR`` environment variable is not available, the script will search for ``/opt/domains/sormas`` by default.<br>
    If it is not found there, you will be prompted to provide the path to the *sormas domain directory*.
    >If you don't have a local sormas installation, for example you are using the docker environment,
