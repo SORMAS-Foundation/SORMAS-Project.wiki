@@ -26,9 +26,9 @@ An example of a populated script could look as follows:
 ```
 INSERT INTO customizableenumvalue (id, uuid, creationdate, changedate, datatype, value, caption, translations, diseases)
 VALUES
-  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISASE_VARIANT', 'B.1.1.7', 'B.1.1.7', NULL, 'CORONAVIRUS'),
-  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISASE_VARIANT', 'P.1', 'P.1', NULL, 'CORONAVIRUS'),
-  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISASE_VARIANT', 'UNKNOWN_VARIANT', 'Unknown variant', '[{"languageCode":"de-DE","value":"Unbekannte Variante"},{"languageCode":"fr-FR","value":"Variante inconnue"}]', NULL);
+  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISEASE_VARIANT', 'B.1.1.7', 'B.1.1.7', NULL, 'CORONAVIRUS'),
+  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISEASE_VARIANT', 'P.1', 'P.1', NULL, 'CORONAVIRUS'),
+  (nextval('entity_seq'), generate_base32_uuid(), now(), now(), 'DISEASE_VARIANT', 'UNKNOWN_VARIANT', 'Unknown variant', '[{"languageCode":"de-DE","value":"Unbekannte Variante"},{"languageCode":"fr-FR","value":"Variante inconnue"}]', NULL);
 ```
 
 Since customizable enum values are cached during server startup, a server restart is required after adding new values to the database.
