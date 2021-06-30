@@ -1,7 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
-* (2021/06/30) Added `map.usecountrycenter`
+* (2021/06/30) Added `duplicatechecks.excludepersonsonlylinkedtoarchivedentries` and `map.usecountrycenter`
 
 ## Table of Contents
 * [Country Settings](#country-settings)
@@ -157,6 +157,13 @@ The similarity threshold after which two names are identified as similar enough 
 
 *Default: 0.65D*  
 *Possible Values: 0.0D - 1.0D*
+
+**`duplicatechecks.excludepersonsonlylinkedtoarchivedentries`**
+
+Excludes persons that are only related to archived cases, contacts or event participants when searching for duplicate persons during case, contact or event participant creation. Setting this value to true might increase performance during imports and entity creation, but will likely lead to more duplicate persons in the system.
+
+*Default: false*  
+*Possible Values: true, false*
 
 **`infrastructuresyncthreshold`**
 
