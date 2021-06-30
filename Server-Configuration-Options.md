@@ -1,5 +1,8 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
+## Recent Changes
+* (2021/06/30) Added `map.usecountrycenter`
+
 ## Table of Contents
 * [Country Settings](#country-settings)
 * [Mobile Application](#mobile-application)
@@ -35,10 +38,17 @@ If your country is using so-called EPID numbers to identify cases, you need to s
 
 **`country.center.latitude` `country.center.longitude`**
 
-GPS coordinates of the geographical center of the country SORMAS is used in. The maps on the Dashboard and the Statistics screen will be centered to these coordinates.
+GPS coordinates of the geographical center of the country SORMAS is used in. The maps on the Dashboard and the Statistics screen will be centered to these coordinates if no user region is provided or map.usecountrycenter is set to true.
 
 *Defaults: 0 (latitude), 0 (longitude)*  
 *Examples: 52.2721095 (latitude), 10.3878027 (longitude)*
+
+**`map.usecountrycenter`**
+
+Forces the dashboard map to always center on the `country.center` coordinates defined above.
+
+*Default: true*  
+*Possible Values: true, false*
 
 **`map.zoom`**
 
