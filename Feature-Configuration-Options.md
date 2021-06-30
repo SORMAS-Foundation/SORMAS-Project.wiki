@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/06/30) Added `EVENT_HIERARCHIES`, `EVENT_PARTICIPANT_RELATED_TO_OTHER_EVENTS_NOTIFICATIONS`, `PERSON_DUPLICATE_CUSTOM_SEARCH` and `SORMAS_TO_SORMAS_ACCEPT_REJECT`
 * (2021/05/20) Added `DOCUMENTS_MULTI_UPLOAD` and various `VIEW_TAB_XXX` feature configurations
 
 ## Table of Contents
@@ -79,13 +80,19 @@ Allows users to upload documents to cases, contacts, events and event actions (i
 
 **`DOCUMENTS_MULTI_UPLOAD`**
 
-llows users to upload multiple documents to cases, contacts, events or event actions at once. Disabling this feature might be necessary if multi-upload is not working due to server configurations.
+Allows users to upload multiple documents to cases, contacts, events or event actions at once. Disabling this feature might be necessary if multi-upload is not working due to server configurations.
 
 *This feature requires the DOCUMENTS feature to be enabled*
 
 **`EVENT_GROUPS`**
 
 Allows users to group events for organizational purposes.
+
+*This feature requires the EVENT_SURVEILLANCE feature to be enabled*
+
+**`EVENT_HIERARCHIES`**
+
+Allows users to hierarchically structure events by setting them as superordinate or subordinate events of other events. (Only the feature configuration has been added, the feature is already part of SORMAS).
 
 *This feature requires the EVENT_SURVEILLANCE feature to be enabled*
 
@@ -118,6 +125,16 @@ Allows users to document the sources of case reports in more detail.
 Disabling these feature configurations will hide the respective tabs from the case/contact views in the web and mobile app.
 
 *These feature require either the CASE_SURVEILANCE or the CONTACT_TRACING feature to be enabled*
+
+**`SORMAS_TO_SORMAS_ACCEPT_REJECT`**
+
+If enabled, when sharing data with other SORMAS instances, a preview of the data to be shared will be sent first to allow users on the receiving instance to either accept or reject it. 
+
+*This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or EVENT_SURVEILLANCE feature to be enabled*
+
+**`PERSON_DUPLICATE_CUSTOM_SEARCH`**
+
+Activates an alternative option in the duplicate person dialog that allows users to search for persons that the system has not marked as potential duplicates.
 
 ## Additional Features
 
@@ -154,6 +171,12 @@ Enables/disables the sending of email and SMS notifications to responsible users
 **`EVENT_PARTICIPANT_CASE_CONFIRMED_NOTIFICATIONS`**
 
 Enables/disables the sending of email and SMS notifications to responsible users when a case resulting from an event participant has been confirmed.
+
+*This feature requires the EVENT_SURVEILLANCE feature to be enabled*
+
+**`EVENT_PARTICIPANT_RELATED_TO_OTHER_EVENTS_NOTIFICATIONS`**
+
+Enables/disables the sending of email and SMS notifications to responsible users of events if persons that are part of their assigned events are added as event participants to additional events.
 
 *This feature requires the EVENT_SURVEILLANCE feature to be enabled*
 
