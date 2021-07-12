@@ -27,14 +27,16 @@ This file allows you to fully customize the upper part of the sidebar.
 
 ## About Page
 
+The about page can be largely customized to display additional information relevant to all users.
+
 ### Custom Documents
 
 The About page can be extended with links to additional documents, e.g. user guides, terms of usage that are specific to your country, etc. If you want to add more documents, you have to create a sub-folder called `aboutfiles` in the custom directory on the server (by default `/opt/sormas/custom/`) and upload your documents there.
 
 ### Custom Copyright Notices
 
-To add custom copyright notices, add a plain HTML file called "copyrightnotices.html" to `/opt/sormas/custom`. An example file is already provided in `sormas-cargoserver/src/main/resources/layout/sormasfolders/custom`
+To add custom copyright notices, add a plain HTML file called "copyrightnotices.html" to the custom directory on the server. An example file is already provided in `sormas-cargoserver/src/main/resources/layout/sormasfolders/custom`
 
 ### Custom Help and Info Section
 
-To add additional information, add a plain HTML file called "additionalinfo.html" to `/opt/sormas/custom`. An example file is already provided in `sormas-cargoserver/src/main/resources/layout/sormasfolders/custom`
+To add additional information, add a plain HTML file called "additionalinfo.html" to the custom directory on the server. An example file is already provided in `sormas-cargoserver/src/main/resources/layout/sormasfolders/custom`
