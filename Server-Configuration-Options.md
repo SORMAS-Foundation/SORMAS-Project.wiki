@@ -14,6 +14,7 @@ This is a list of options contained in the **sormas.properties** file that can b
 * [Custom Branding](#custom-branding)
 * [Authentication](#authentication)
 * [Geocoding Service](#geocoding-service)
+* [SORMAS Central](#sormas-central)
 * [SORMAS2SORMAS Interface](#sormas2sormas-interface)
 * [SurvNet Interface](#survnet-interface)
 * [Symptom Journals and Patient Diaries](#symptom-journals-and-patient-diaries)
@@ -308,8 +309,6 @@ Path on the server where certificates and files related to SORMAS2SORMAS are sto
 **`sormas2sormas.id`**
 
 The S2S ID of this instance.
-
-*Default: {host name}-server-access-data.csv*
 
 **`sormas2sormas.keystoreName`**
 
