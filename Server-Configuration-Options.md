@@ -1,6 +1,8 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/07/27) Added `sormas1sormas.rootCaAlias`, `sormas2sormas.oidc.realm`, `sormas2sormas.oidc.clientId`, `sormas2sormas.oidc.clientSecret` and `central.oidc.url`
+* (2021/07/27) Renamed `sormas2sormas.serverAccessDataFileName` to `sormas2sormas.id` and updated its description
 * (2021/06/30) Added `duplicatechecks.excludepersonsonlylinkedtoarchivedentries` and `map.usecountrycenter`
 
 ## Table of Contents
@@ -287,6 +289,14 @@ EPSG4326 WKT string used to interpret geo coordinates (e.g. axis order).
 
 *Default: GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.01745329251994328,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Long\",EAST],AXIS[\"Lat\",NORTH],AUTHORITY[\"EPSG\",\"4326\"]]*
 
+## SORMAS Central
+
+SORMAS Central currently serves as the central point that connects all SORMAS2SORMAS instances.
+
+**`central.oidc.url`**
+
+URL of the OIDC server (e.g., Keycloak) authenticating 3rd party requests.
+
 ## SORMAS2SORMAS Interface
 
 **`sormas2sormas.path`**
@@ -295,21 +305,25 @@ Path on the server where certificates and files related to SORMAS2SORMAS are sto
 
 *Default: /opt/sormas/sormas2sormas/*
 
-**`sormas2sormas.serverAccessDataFileName`**
+**`sormas2sormas.id`**
 
-Name of the file containing server access data (organization ID, organization name, host name of the server, ReST user password).
+The S2S ID of this instance.
 
 *Default: {host name}-server-access-data.csv*
 
 **`sormas2sormas.keystoreName`**
 
-Name of the generated key store file.
+Name of the key store file.
 
 *Default: {host name}.sormas2sormas.keystore.p12*
 
 **`sormas2sormas.keystorePass`**
 
 Password of the key store.
+
+**`sormas2sormas.rootCaAlias`**
+
+The alias of the trusted root CA.
 
 **`sormas2sormas.truststoreName`**
 
@@ -320,6 +334,18 @@ Name of the trust store file.
 **`sormas2sormas.truststorePass`**
 
 Password of the trust store.
+
+**`sormas2sormas.oidc.realm`**
+
+Name of the authorization realm.
+
+**`sormas2sormas.oidc.clientId`**
+
+The client ID used in OIDC.
+
+**`sormas2sormas.oidc.clientSecret`**
+
+The client secret used in OIDC.
 
 **`sormas2sormas.retainCaseExternalToken`**
 
