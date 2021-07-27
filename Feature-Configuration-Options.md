@@ -135,19 +135,25 @@ Disabling these feature configurations will hide the respective tabs from the ca
 
 If enabled, when sharing data with other SORMAS instances, a preview of the data to be shared will be sent first to allow users on the receiving instance to either accept or reject it. 
 
+*This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or EVENT_SURVEILLANCE feature to be enabled*
+
 **`SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`**
 
 Allows cases to be shared together with contacts and samples through SORMAS2SORMAS.
+
+*This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or SAMPLES_LAB feature to be enabled*
 
 **`SORMAS_TO_SORMAS_SHARE_EVENTS`**
 
 Allows events to be shared together with event participants through SORMAS2SORMAS.
 
+*This feature requires the EVENT_SURVEILLANCE feature to be enabled*
+
 **`SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`**
 
 Allows lab messages to be shared through SORMAS2SORMAS while processing them.
 
-*This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or EVENT_SURVEILLANCE feature to be enabled*
+*This feature requires the LAB_MESSAGES feature to be enabled*
 
 **`PERSON_DUPLICATE_CUSTOM_SEARCH`**
 
