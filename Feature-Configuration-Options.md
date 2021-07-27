@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/07/27) Added `IMMUNIZATION_MANAGEMENT`, `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`, `SORMAS_TO_SORMAS_SHARE_EVENTS` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
 * (2021/06/30) Added `EVENT_HIERARCHIES`, `EVENT_PARTICIPANT_RELATED_TO_OTHER_EVENTS_NOTIFICATIONS`, `PERSON_DUPLICATE_CUSTOM_SEARCH` and `SORMAS_TO_SORMAS_ACCEPT_REJECT`
 * (2021/05/20) Added `DOCUMENTS_MULTI_UPLOAD` and various `VIEW_TAB_XXX` feature configurations
 
@@ -55,6 +56,10 @@ Enables/disables the task management module that allows to (manually or automati
 **`WEEKLY_REPORTING`**
 
 Enables/disables the weekly reports that can be submitted by users of the mobile app to confirm the number of cases they have created over the course of a week.
+
+**`IMMUNIZATION_MANAGEMENT`**
+
+Enables/disables an extensive immunization management for persons and their associated cases, contacts, and event participants. **THIS FEATURE IS NOT FULLY IMPLEMENTED and should not be enabled!**
 
 ## Feature Extensions
 
@@ -129,6 +134,18 @@ Disabling these feature configurations will hide the respective tabs from the ca
 **`SORMAS_TO_SORMAS_ACCEPT_REJECT`**
 
 If enabled, when sharing data with other SORMAS instances, a preview of the data to be shared will be sent first to allow users on the receiving instance to either accept or reject it. 
+
+**`SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`**
+
+Allows cases to be shared together with contacts and samples through SORMAS2SORMAS.
+
+**`SORMAS_TO_SORMAS_SHARE_EVENTS`**
+
+Allows events to be shared together with event participants through SORMAS2SORMAS.
+
+**`SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`**
+
+Allows lab messages to be shared through SORMAS2SORMAS while processing them.
 
 *This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or EVENT_SURVEILLANCE feature to be enabled*
 
