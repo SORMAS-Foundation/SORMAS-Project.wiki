@@ -14,7 +14,7 @@ The `customizableenumvalue` table contains a row for each custom enumeration val
 To add new custom enum values to the system, please execute the following SQL script and replace the placeholders according to the table description above. The `translations` and `diseases` columns are optional and can be taken out of the script, or the placeholders can be replaced with `NULL`. All other columns are mandatory.
 
 ```
-INSERT INTO diseasevariant (id, uuid, creationdate, changedate, datatype, value, caption, translations, diseases)
+INSERT INTO customizableenumvalue (id, uuid, creationdate, changedate, datatype, value, caption, translations, diseases)
 VALUES
   (nextval('entity_seq'), generate_base32_uuid(), now(), now(), '{{ datatype }}', '{{ value }}', '{{ caption }}', '{{ translations }}', '{{ diseases }}');
 ```
