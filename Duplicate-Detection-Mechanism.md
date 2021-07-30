@@ -26,7 +26,7 @@ Whenever a user tries to create data that involves persons - cases, contacts, or
 
 ## Cases
 
-When a user tries to create a case and a potentially duplicate person has been identified and selected, the system is additionally checked for similar cases of the selected person. A case is classified as a potential dupliate if it meets the following requirements. Any variable that is not specified for the created case is ignored in this calculation. Only cases that have not been marked as deleted are considered.
+When a user tries to create a case and a potentially duplicate person has been identified and selected, the system is additionally checked for similar cases of the selected person. A case is classified as a potential dupliate if it meets the following requirements. Any variable that is not specified for the created case is ignored in this calculation. Only cases that have not been marked as deleted are considered, including archived cases.
 
 * Both cases must have the **same disease**.
 * Both cases must have the **same place of stay region** or, if the place of stay region is empty, **same responsible region**.
@@ -34,7 +34,7 @@ When a user tries to create a case and a potentially duplicate person has been i
 
 ## Contacts
 
-When a user tries to create a contact and a potentially duplicate person has been identified and selected, the system is additionally checked for similar contacts of the selected person. A contact is classified as a potential dupliate if it meets the following requirements. Any variable that is not specified for the created contact is ignored in this calculation. Only contacts that have not been marked as deleted are considered.
+When a user tries to create a contact and a potentially duplicate person has been identified and selected, the system is additionally checked for similar contacts of the selected person. A contact is classified as a potential dupliate if it meets the following requirements. Any variable that is not specified for the created contact is ignored in this calculation. Only contacts that have not been marked as deleted are considered, including contacts of archived cases.
 
 * If no source case has been selected, both contacts must have the **same disease**.
 * If a source case has been selected, both contacts must have the **same source case**.
