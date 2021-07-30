@@ -13,6 +13,9 @@ Welcome to the SORMAS GitHub Wiki!
 * [Adding a New Disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Disease)
 * [Adding a New Field to an Entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Field-to-an-Entity)
 
+## User Guides
+* [Duplicate Detection Mechanism](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism)
+
 ## Campaign Management
 * [Creating Form Definitions for Campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Form-Definitions-for-Campaigns)
 * [Creating Diagram Definitions for Campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Diagram-Definitions-for-Campaigns)
