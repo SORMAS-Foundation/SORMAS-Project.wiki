@@ -308,25 +308,25 @@ Path on the server where certificates and files related to SORMAS2SORMAS are sto
 
 **`sormas2sormas.id`**
 
-The S2S ID of this instance.
+The unique S2S ID of this instance.
 
 **`sormas2sormas.keystoreName`**
 
-Name of the key store file.
+Name of the key store file used for data encryption under `sormas2sormas.path`.
 
 *Default: {host name}.sormas2sormas.keystore.p12*
 
 **`sormas2sormas.keystorePass`**
 
-Password of the key store.
+Password of the key store used for data encryption.
 
 **`sormas2sormas.rootCaAlias`**
 
-The alias of the trusted root CA.
+The alias of the trusted root CA. This is used to fetch the CA from the key store.
 
 **`sormas2sormas.truststoreName`**
 
-Name of the trust store file.
+Name of the trust store file used for verification of incoming S2S data. Placed under `sormas2sormas.path`.
 
 *Default: sormas2sormas.truststore.p12*
 
@@ -340,11 +340,11 @@ Name of the authorization realm.
 
 **`sormas2sormas.oidc.clientId`**
 
-The client ID used in OIDC.
+The client ID used in OIDC (client authorization grant).
 
 **`sormas2sormas.oidc.clientSecret`**
 
-The client secret used in OIDC.
+The client secret used in OIDC (client authorization grant).
 
 **`sormas2sormas.retainCaseExternalToken`**
 
