@@ -346,6 +346,22 @@ The client ID used in OIDC (client authorization grant).
 
 The client secret used in OIDC (client authorization grant).
 
+
+**`sormas2sormas.etcd.clientName`**
+
+The client name which is used to authenticate to the central etcd.
+
+
+**`sormas2sormas.etcd.clientPassword`**
+
+The password which is used to authenticate to the central etcd.
+
+
+**`sormas2sormas.etcd.keyPrefix`**
+
+The key space (prefix) which is used in etcd to store S2S related information.
+
+
 **`sormas2sormas.retainCaseExternalToken`**
 
 Determines whether external tokens are retained when sharing entities.
