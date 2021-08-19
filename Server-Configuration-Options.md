@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/08/19) Added `central.etcd.host` and `central.etcd.caPath`
 * (2021/07/27) Added `sormas1sormas.rootCaAlias`, `sormas2sormas.oidc.realm`, `sormas2sormas.oidc.clientId`, `sormas2sormas.oidc.clientSecret` and `central.oidc.url`
 * (2021/07/27) Renamed `sormas2sormas.serverAccessDataFileName` to `sormas2sormas.id` and updated its description
 * (2021/06/30) Added `duplicatechecks.excludepersonsonlylinkedtoarchivedentries` and `map.usecountrycenter`
@@ -298,6 +299,16 @@ SORMAS Central currently serves as the central point that connects all SORMAS2SO
 
 URL of the OIDC server (e.g., Keycloak) authenticating 3rd party requests.
 
+**`central.etcd.host`**
+
+The host name of the etcd instance providing data.
+
+**`central.etcd.caPath`**
+
+The path to the CA cert trusted by etcd clients.
+
+*Default: /tmp/s2s/etcd/ca.pem*
+
 ## SORMAS2SORMAS Interface
 
 **`sormas2sormas.path`**
@@ -346,21 +357,17 @@ The client ID used in OIDC (client authorization grant).
 
 The client secret used in OIDC (client authorization grant).
 
-
 **`sormas2sormas.etcd.clientName`**
 
 The client name which is used to authenticate to the central etcd.
-
 
 **`sormas2sormas.etcd.clientPassword`**
 
 The password which is used to authenticate to the central etcd.
 
-
 **`sormas2sormas.etcd.keyPrefix`**
 
 The key space (prefix) which is used in etcd to store S2S related information.
-
 
 **`sormas2sormas.retainCaseExternalToken`**
 
