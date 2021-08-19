@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/08/19) Added `IMMUNIZATION_STATUS_AUTOMATION`
 * (2021/08/16) Added `TRAVEL_ENTRIES`
 * (2021/07/27) Added `IMMUNIZATION_MANAGEMENT`, `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`, `SORMAS_TO_SORMAS_SHARE_EVENTS` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
 * (2021/06/30) Added `EVENT_HIERARCHIES`, `EVENT_PARTICIPANT_RELATED_TO_OTHER_EVENTS_NOTIFICATIONS`, `PERSON_DUPLICATE_CUSTOM_SEARCH` and `SORMAS_TO_SORMAS_ACCEPT_REJECT`
@@ -159,6 +160,10 @@ Allows events to be shared together with event participants through SORMAS2SORMA
 Allows lab messages to be shared through SORMAS2SORMAS while processing them.
 
 *This feature requires the LAB_MESSAGES feature to be enabled*
+
+**`IMMUNIZATION_STATUS_AUTOMATION`**
+
+Enabled/disables a nightly cronjob that automatically sets the status of immunizations to expired if they were acquired before and the valid until date has been exceeded. **THE IMMUNIZATION FEATURE IS NOT FULLY IMPLEMENTED and this feature should therefore not be enabled.**
 
 **`PERSON_DUPLICATE_CUSTOM_SEARCH`**
 
