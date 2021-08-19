@@ -10,7 +10,7 @@ Welcome to the SORMAS GitHub Wiki!
 * [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
 
 ## Development Guides
-* [Development/Review Checklist](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Development-Review-Checklist)
+* [Development/Review Checklist](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Development-and-Review-Checklist)
 * [Adding a New Disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Disease)
 * [Adding a New Field to an Entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Field-to-an-Entity)
 
