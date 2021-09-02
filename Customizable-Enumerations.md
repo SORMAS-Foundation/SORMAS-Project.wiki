@@ -1,10 +1,16 @@
 ## Introduction
-SORMAS 1.60.0 has introduced a new customization feature that allows server administrators with database access to define their own server-specific values for supported enumerations. Right now, this feature only supports **Disease Variants**, which were formerly stored in their own table and have now been migrated to the new `customizableenumvalue` table. This guide explains how new values can be added to this table.
+SORMAS 1.60.0 has introduced a new customization feature that allows server administrators with database access to define their own server-specific values for supported enumerations. This guide explains how new values can be added to this table.
+
+## Supported Enumerations
+The following enumerations can currently be customized in the database:
+
+* Disease variants (data type: `DISEASE_VARIANT`)
+* Other specific event risk (data type: `SPECIFIC_EVENT_RISK`)
 
 ## Database Table
 The `customizableenumvalue` table contains a row for each custom enumeration value that has been added to the system. These can be values that are automatically migrated from old enum types, or values that have been added by a system administrator. This table consists of the following columns (besides the usual columns that are part of every SORMAS table; the description, descriptiontransaltions and properties columns are currently unused and should be left empty):
 
-* **`datatype`**: The enumeration type which defines in which places of the application the value will be selectable. Currently only the datatype `DISEASE_VARIANT` is supported.
+* **`datatype`**: The enumeration type which defines in which places of the application the value will be selectable, e.g. `DISEASE_VARIANT`.
 * **`value`**: The enumeration value, used as a technical identifier. Needs to be unique for its datatype and is not actually displayed anywhere in the application. It's recommended to use Java constant naming convention, e.g. `NEW_ENUM_VALUE`.
 * **`caption`**: The default caption of the enum value according to the server locale specified in the properties file. This is what's actually displayed in the user interface.
 * **`translations`**: Optional translations of this enum value to other languages that users of your system might be using. If their language is defined here, it will be used instead of the default caption. The translation format is explained in the "Adding Translations" section.
