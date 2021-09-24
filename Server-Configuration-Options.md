@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/09/24) Added `documentUploadSizeLimitMb` and `importFileSizeLimitMb`, renamed `sormas2sormas.etcd.clientName` to `central.etcd.clientName`, renamed `sormas2sormas.etcd.clientPassword` to `central.etcd.clientPassword`
 * (2021/08/19) Added `central.etcd.host` and `central.etcd.caPath`
 * (2021/07/27) Added `sormas1sormas.rootCaAlias`, `sormas2sormas.oidc.realm`, `sormas2sormas.oidc.clientId`, `sormas2sormas.oidc.clientSecret` and `central.oidc.url`
 * (2021/07/27) Renamed `sormas2sormas.serverAccessDataFileName` to `sormas2sormas.id` and updated its description
@@ -200,6 +201,18 @@ Replacement for empty variables in generated documents.
 
 *Default: ./.*
 
+**`documentUploadSizeLimitMb`**
+
+Maximum file size allowed for the upload of documents and document templates in MB.
+
+*Default: 20*
+
+**`importFileSizeLimitMb`**
+
+Maximum file size allowed for the upload of import files in MB.
+
+*Default: 20*
+
 ## Communication and Notifications
 
 **`email.sender.address`**
@@ -303,11 +316,17 @@ URL of the OIDC server (e.g., Keycloak) authenticating 3rd party requests.
 
 The host name of the etcd instance providing data.
 
+**`central.etcd.clientName`**
+
+The client name which is used to authenticate to the central etcd.
+
+**`central.etcd.clientPassword`**
+
+The password which is used to authenticate to the central etcd.
+
 **`central.etcd.caPath`**
 
 The path to the CA cert trusted by etcd clients.
-
-*Default: /tmp/s2s/etcd/ca.pem*
 
 ## SORMAS2SORMAS Interface
 
@@ -356,14 +375,6 @@ The client ID used in OIDC (client authorization grant).
 **`sormas2sormas.oidc.clientSecret`**
 
 The client secret used in OIDC (client authorization grant).
-
-**`sormas2sormas.etcd.clientName`**
-
-The client name which is used to authenticate to the central etcd.
-
-**`sormas2sormas.etcd.clientPassword`**
-
-The password which is used to authenticate to the central etcd.
 
 **`sormas2sormas.etcd.keyPrefix`**
 
