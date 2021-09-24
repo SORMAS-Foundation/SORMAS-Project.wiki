@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/09/24) Added `EDIT_INFRASTRUCTURE_DATA`
 * (2021/08/19) Added `IMMUNIZATION_STATUS_AUTOMATION`
 * (2021/08/16) Added `TRAVEL_ENTRIES`
 * (2021/07/27) Added `IMMUNIZATION_MANAGEMENT`, `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`, `SORMAS_TO_SORMAS_SHARE_EVENTS` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
@@ -168,6 +169,10 @@ Enabled/disables a nightly cronjob that automatically sets the status of immuniz
 **`PERSON_DUPLICATE_CUSTOM_SEARCH`**
 
 Activates an alternative option in the duplicate person dialog that allows users to search for persons that the system has not marked as potential duplicates.
+
+**`EDIT_INFRASTRUCTURE_DATA`**
+
+Allows users with the respective user rights to create, edit, import, and archive continents, subcontinents, countries, regions, districts, and communities.
 
 ## Additional Features
 
