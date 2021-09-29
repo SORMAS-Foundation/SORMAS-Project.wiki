@@ -1,11 +1,16 @@
 ## Introduction
 SORMAS 1.60.0 has introduced a new customization feature that allows server administrators with database access to define their own server-specific values for supported enumerations. This guide explains how new values can be added to this table.
 
-## Supported Enumerations
-The following enumerations can currently be customized in the database:
+## Supported Enumerations and Properties
+The following enumerations and their properties can currently be customized in the database:
 
-* Disease variants (data type: `DISEASE_VARIANT`)
-* Other specific event risk (data type: `SPECIFIC_EVENT_RISK`)
+#### Disease variants
+* Data type: `DISEASE_VARIANT`
+* Properties:
+  * `hasDetails`: Whether the "Disease variant details" field is shown when selecting this variant.  
+**Supported values:** true, false
+#### Other specific event risk
+* Data type: `SPECIFIC_EVENT_RISK`
 
 ## Database Table
 The `customizableenumvalue` table contains a row for each custom enumeration value that has been added to the system. These can be values that are automatically migrated from old enum types, or values that have been added by a system administrator. This table consists of the following columns (besides the usual columns that are part of every SORMAS table; the description, descriptiontransaltions and properties columns are currently unused and should be left empty):
@@ -66,3 +71,12 @@ Additional translations can simply be added inside the square brackets and have 
   {"languageCode":"es-ES","value":"Valor del ejemplo"}
 ]
 ```
+
+## Configuring Properties
+Some customizable enumerations can be further configured by adding content to the `properties` column (please see the *Supported Enumerations and Properties* section for a list of supported properties). The notation here is the same as for translation into a single language described above. For example, to enable the disease variant details field when a specific disease variant is selected, the content of the properties column would look like this:
+
+```
+{"hasDetails": true}
+```
+
+Additional properties would be added into the curly braces, with individual properties being separated by commas.
