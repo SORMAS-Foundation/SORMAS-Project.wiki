@@ -388,9 +388,9 @@ Determines whether external tokens are retained when sharing entities.
 *Default: true*  
 *Possible Values: true, false*
 
-`sormas2sormas.ignoreProperty.additionalDetails` `sormas2sormas.ignoreProperty.externalId` `sormas2sormas.ignoreProperty.externalToken` `sormas2sormas.ignoreProperty.internalToken`
+**`sormas2sormas.ignoreProperty.additionalDetails` `sormas2sormas.ignoreProperty.externalId` `sormas2sormas.ignoreProperty.externalToken` `sormas2sormas.ignoreProperty.internalToken`**
 
-Toggles whether the specified property is excluded from the data shared with other systems.
+Specifies whether the respective property is excluded from the data shared with other systems.
 
 *Default: true*  
 *Possible Values: true, false*
