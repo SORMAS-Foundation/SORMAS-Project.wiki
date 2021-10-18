@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/10/18) Added `sormas2sormas.ignoreProperty.additionalDetails`, `sormas2sormas.ignoreProperty.externalId`, `sormas2sormas.ignoreProperty.externalToken` and `sormas2sormas.ignoreProperty.internalToken`
 * (2021/09/24) Added `documentUploadSizeLimitMb` and `importFileSizeLimitMb`, renamed `sormas2sormas.etcd.clientName` to `central.etcd.clientName`, renamed `sormas2sormas.etcd.clientPassword` to `central.etcd.clientPassword`
 * (2021/08/19) Added `central.etcd.host` and `central.etcd.caPath`
 * (2021/07/27) Added `sormas1sormas.rootCaAlias`, `sormas2sormas.oidc.realm`, `sormas2sormas.oidc.clientId`, `sormas2sormas.oidc.clientSecret` and `central.oidc.url`
@@ -383,6 +384,13 @@ The key space (prefix) which is used in etcd to store S2S related information.
 **`sormas2sormas.retainCaseExternalToken`**
 
 Determines whether external tokens are retained when sharing entities.
+
+*Default: true*  
+*Possible Values: true, false*
+
+`sormas2sormas.ignoreProperty.additionalDetails` `sormas2sormas.ignoreProperty.externalId` `sormas2sormas.ignoreProperty.externalToken` `sormas2sormas.ignoreProperty.internalToken`
+
+Toggles whether the specified property is excluded from the data shared with other systems.
 
 *Default: true*  
 *Possible Values: true, false*
