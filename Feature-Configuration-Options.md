@@ -108,6 +108,10 @@ Allows users to hierarchically structure events by setting them as superordinate
 
 *This feature requires the EVENT_SURVEILLANCE feature to be enabled*
 
+**`ADDITIONAL_TESTS`**
+
+Allows users to add additional tests (e.g. to document blood values) to samples.
+
 **`LAB_MESSAGES`**
 
 Enables/disables receiving and processing lab messages from an external laboratory information and management system.
