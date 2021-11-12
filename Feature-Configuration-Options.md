@@ -60,7 +60,7 @@ Enables/disables the weekly reports that can be submitted by users of the mobile
 
 **`IMMUNIZATION_MANAGEMENT`**
 
-Enables/disables an extensive immunization management for persons and their associated cases, contacts, and event participants. **THIS FEATURE IS NOT FULLY IMPLEMENTED and should not be enabled!**
+Enables/disables an extensive immunization management for persons and their associated cases, contacts, and event participants.
 
 **`TRAVEL_ENTRIES`**
 
@@ -166,7 +166,7 @@ Allows lab messages to be shared through SORMAS2SORMAS while processing them.
 
 **`IMMUNIZATION_STATUS_AUTOMATION`**
 
-Enabled/disables a nightly cronjob that automatically sets the status of immunizations to expired if they were acquired before and the valid until date has been exceeded. **THE IMMUNIZATION FEATURE IS NOT FULLY IMPLEMENTED and this feature should therefore not be enabled.**
+Enabled/disables a nightly cronjob that automatically sets the status of immunizations to expired if they were acquired before and the valid until date has been exceeded.
 
 **`PERSON_DUPLICATE_CUSTOM_SEARCH`**
 
