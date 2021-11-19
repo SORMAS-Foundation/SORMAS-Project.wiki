@@ -329,7 +329,7 @@ The path to the CA cert trusted by etcd clients.
 
 **`central.location.sync`**
 
-Enables location data sync with central.
+If set to true, all infrastructure data from the central location will be synchronized into the local SORMAS database at startup and on a nightly basis.
 
 ## SORMAS2SORMAS Interface
 
