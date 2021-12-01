@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2021/12/01) Added information about properties, added `REDUCED` property to `IMMUNIZATION_MANAGEMENT`
 * (2021/11/08) Added `ADDITIONAL_TESTS`
 * (2021/09/24) Added `EDIT_INFRASTRUCTURE_DATA`
 * (2021/08/19) Added `IMMUNIZATION_STATUS_AUTOMATION`
@@ -8,12 +9,35 @@ This is a list of feature configurations that can be edited in the database to c
 
 ## Table of Contents
 
+* [Feature Properties](#feature-properties)
 * [Feature Modules](#feature-modules)
 * [Feature Extensions](#feature-extensions)
 * [Additional Features](#additional-features)
 * [Notification Configurations](#notification-configurations)
 * [Task Generation Configurations](#task-generation-configurations)
 
+## Feature Properties
+
+Some features support additional properties that allow further customization of the feature. These properties can be configured by adding content to the `properties` column of the respective feature type in the `featureconfiguration` database table. Supported properties are listed underneath the feature below. Please make sure to only add supported properties to the database.
+
+Adding a property to a feature type can be done by using the following script:
+
+```
+UPDATE featureconfiguration SET properties = coalesce(properties, '{}')::jsonb || '{"PROPERTY_NAME":PROPERTY_VALUE}' WHERE featuretype = 'FEATURE_TYPE';
+```
+
+In this script, you have to replace:
+* `PROPERTY_NAME` with the name of the supported property. Please note that the property needs to be written in upper case. 
+* `PROPERTY_VALUE` with the value you want to assign to the property.
+* `FEATURE_TYPE` with the feature type that you want to set the property for.
+
+An example script to set the `REDUCED` property of the immunization management module to true would look like this:
+
+```
+UPDATE featureconfiguration SET properties = coalesce(properties, '{}')::jsonb || '{"REDUCED":true}' WHERE featuretype = 'IMMUNIZATION_MANAGEMENT';
+```
+
+ 
 ## Feature Modules
 
 All of these feature configurations can be used to completely enable or disable a feature module in SORMAS for all users.
@@ -61,6 +85,10 @@ Enables/disables the weekly reports that can be submitted by users of the mobile
 **`IMMUNIZATION_MANAGEMENT`**
 
 Enables/disables an extensive immunization management for persons and their associated cases, contacts, and event participants.
+
+>**Supported Properties**  
+>
+>`REDUCED`: If enabled, removes the immunization automation, hides the immunization directory and lists and allows users to directly add vaccinations to cases, contacts and event participants. *Expected values:* true, false
 
 **`TRAVEL_ENTRIES`**
 
