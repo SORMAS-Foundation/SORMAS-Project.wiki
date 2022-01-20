@@ -1,11 +1,10 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/01/20) Added `AUTOMATIC_RESPONSIBILITY_ASSIGNMENT` property to `CASE_SURVEILANCE` and `CONTACT_TRACING`, added `ALLOW_FREE_FOLLOW_UP_OVERWRITE` property to `CONTACT_TRACING` and `CASE_FOLLOWUP`
 * (2021/12/01) Added information about properties, added `REDUCED` property to `IMMUNIZATION_MANAGEMENT`
 * (2021/11/08) Added `ADDITIONAL_TESTS`
 * (2021/09/24) Added `EDIT_INFRASTRUCTURE_DATA`
-* (2021/08/19) Added `IMMUNIZATION_STATUS_AUTOMATION`
-* (2021/08/16) Added `TRAVEL_ENTRIES`
 
 ## Table of Contents
 
@@ -54,6 +53,10 @@ Enables/disables the campaigns module that allows to create and maintain vaccina
 
 Enables/disables the case surveillance module that is the core of SORMAS and is used to create and maintain disease cases.
 
+>**Supported Properties**  
+>
+>`AUTOMATIC_RESPONSIBILITY_ASSIGNMENT `: Toggles whether or not users are automatically set as responsible users of cases. *Expected values:* true, false
+
 **`CLINICAL_MANAGEMENT`**
 
 Enables/disables the clinical management module that allows authorized users to document prescriptions and therapies as well as clinical visits for cases.
@@ -63,6 +66,12 @@ Enables/disables the clinical management module that allows authorized users to 
 Enables/disables the contact management module that allows to create and maintain contact events.
 
 *This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+>**Supported Properties**  
+>
+>`ALLOW_FREE_FOLLOW_UP_OVERWRITE`: If enabled, allows users to set a follow-up until date before the expected date based on the default follow-up period of the disease. *Expected values:* true, false
+>
+>`AUTOMATIC_RESPONSIBILITY_ASSIGNMENT`: Toggles whether or not users are automatically set as responsible users of contacts. *Expected values:* true, false
 
 **`EVENT_SURVEILLANCE`**
 
@@ -109,6 +118,10 @@ Allows users to assign tasks to other users with a higher jurisdiction, e.g. use
 Enables/disables the creation and management of follow-up visits for cases, similar to those of contacts.
 
 *This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+>**Supported Properties**  
+>
+>`ALLOW_FREE_FOLLOW_UP_OVERWRITE`: If enabled, allows users to set a follow-up until date before the expected date based on the default follow-up period of the disease. *Expected values:* true, false
 
 **`DOCUMENTS`**
 
