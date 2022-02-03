@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/02/03) Added `DASHBOARD`
 * (2022/01/20) Added `AUTOMATIC_RESPONSIBILITY_ASSIGNMENT` property to `CASE_SURVEILANCE` and `CONTACT_TRACING`, added `ALLOW_FREE_FOLLOW_UP_OVERWRITE` property to `CONTACT_TRACING` and `CASE_FOLLOWUP`
 * (2021/12/01) Added information about properties, added `REDUCED` property to `IMMUNIZATION_MANAGEMENT`
 * (2021/11/08) Added `ADDITIONAL_TESTS`
@@ -102,6 +103,10 @@ Enables/disables an extensive immunization management for persons and their asso
 **`TRAVEL_ENTRIES`**
 
 Enables/disables the travel entry module that currently allows German servers to manage travel entries imported from DEA.
+
+**`DASHBOARD`**
+
+Enables/disables the dashboard screen that is shown to users with access to at least one of the dashboards.
 
 ## Feature Extensions
 
