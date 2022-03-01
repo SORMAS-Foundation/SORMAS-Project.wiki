@@ -1,11 +1,11 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/03/01) Added `ALLOW_FREE_EDITING` property to `TASK_MANAGEMENT`
 * (2022/02/03) Added `DASHBOARD`
 * (2022/01/20) Added `AUTOMATIC_RESPONSIBILITY_ASSIGNMENT` property to `CASE_SURVEILANCE` and `CONTACT_TRACING`, added `ALLOW_FREE_FOLLOW_UP_OVERWRITE` property to `CONTACT_TRACING` and `CASE_FOLLOWUP`
 * (2021/12/01) Added information about properties, added `REDUCED` property to `IMMUNIZATION_MANAGEMENT`
 * (2021/11/08) Added `ADDITIONAL_TESTS`
-* (2021/09/24) Added `EDIT_INFRASTRUCTURE_DATA`
 
 ## Table of Contents
 
@@ -87,6 +87,10 @@ Enables/disables the laboratory module that allows to create and maintain sample
 **`TASK_MANAGEMENT`**
 
 Enables/disables the task management module that allows to (manually or automatically) create tasks, assign them to users, and track their status.
+
+>**Supported Properties**  
+>
+>`ALLOW_FREE_EDITING`: If enabled, allows all users with the respective user right to edit all tasks they have access to. *Expected values:* true, false
 
 **`WEEKLY_REPORTING`**
 
