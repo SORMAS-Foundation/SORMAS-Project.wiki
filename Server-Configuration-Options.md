@@ -1,10 +1,10 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/03/04) Added `interface.patientdiary.tokenLifetime`, `map.tiles.url` and `map.tiles.attribution`
 * (2022/01/20) Added `sormasStats.url`, `interface.patientdiary.acceptPhoneContact`, `interface.patientdiary.frontendAuthurl` and `survnet.versionEndpoint`
 * (2021/11/08) Added `central.location.sync`, removed `sormas2sormas.retainCaseExternalToken`
 * (2021/10/18) Added `sormas2sormas.ignoreProperty.additionalDetails`, `sormas2sormas.ignoreProperty.externalId`, `sormas2sormas.ignoreProperty.externalToken` and `sormas2sormas.ignoreProperty.internalToken`
-* (2021/09/24) Added `documentUploadSizeLimitMb` and `importFileSizeLimitMb`, renamed `sormas2sormas.etcd.clientName` to `central.etcd.clientName`, renamed `sormas2sormas.etcd.clientPassword` to `central.etcd.clientPassword`
 
 ## Table of Contents
 * [Country Settings](#country-settings)
@@ -59,6 +59,16 @@ Forces the dashboard map to always center on the `country.center` coordinates de
 Initial zoom level of the maps on the Dashboard and the Statistics screen.
 
 *Default: 1*
+
+**`map.tiles.url`**
+
+URL used to retrieve the tileset for maps.
+
+*Example: https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png*
+
+**`map.tiles.attribution`**
+
+Attribution of the map tileset, required for tiles from OpenStreetMap (see https://www.openstreetmap.org/copyright)
 
 **`csv.separator`**
 
@@ -447,6 +457,12 @@ URL used to retrieve tokens for backend requests.
 **`interface.patientdiary.frontendAuthurl`**
 
 URL used to retrieve tokens for frontend requests. If not specified, the authurl is used instead.
+
+**`interface.patientdiary.tokenLifetime`**
+
+Number of seconds tokens fetched via the authurl are cached.
+
+*Default: 21600*
 
 **`interface.patientdiary.email`** **`interface.patientdiary.password`**
 
