@@ -1,7 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
-* (2022/03/01) Added `DELETE_PERMANENT`
+* (2022/03/07) Added `DELETE_PERMANENT`
 * (2022/03/01) Added `ALLOW_FREE_EDITING` property to `TASK_MANAGEMENT`
 * (2022/02/03) Added `DASHBOARD`
 * (2022/01/20) Added `AUTOMATIC_RESPONSIBILITY_ASSIGNMENT` property to `CASE_SURVEILANCE` and `CONTACT_TRACING`, added `ALLOW_FREE_FOLLOW_UP_OVERWRITE` property to `CONTACT_TRACING` and `CASE_FOLLOWUP`
