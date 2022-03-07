@@ -113,7 +113,7 @@ Enables/disables the travel entry module that currently allows German servers to
 
 Enables/disables the dashboard screen that is shown to users with access to at least one of the dashboards.
 
-** DELETE_PERMANENT **
+**`DELETE_PERMANENT`**
 
 Enables/disabled permanent deletion of core entities (case / contact / event / event part. / immunization / travel entry)
 
