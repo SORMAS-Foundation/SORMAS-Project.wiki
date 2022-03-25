@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/03/25) Added `AUTOMATIC_ARCHIVING` and `EDIT_ARCHIVED_ENTITIES`
 * (2022/03/07) Added `DELETE_PERMANENT`
 * (2022/03/01) Added `ALLOW_FREE_EDITING` property to `TASK_MANAGEMENT`
 * (2022/02/03) Added `DASHBOARD`
@@ -11,6 +12,7 @@ This is a list of feature configurations that can be edited in the database to c
 ## Table of Contents
 
 * [Feature Properties](#feature-properties)
+* [Entity Types](#entity-types)
 * [Feature Modules](#feature-modules)
 * [Feature Extensions](#feature-extensions)
 * [Additional Features](#additional-features)
@@ -38,6 +40,9 @@ An example script to set the `REDUCED` property of the immunization management m
 UPDATE featureconfiguration SET properties = coalesce(properties, '{}')::jsonb || '{"REDUCED":true}' WHERE featuretype = 'IMMUNIZATION_MANAGEMENT';
 ```
 
+## Entity Types
+
+Some features can be defined once per entity that the feature is relevant for. The database needs to contain one entry per combination of feature type and entity type, and the entity type column has to be filled with a supporting entity. Please refer to the individual feature type in this overview to learn about the supported entity types.
  
 ## Feature Modules
 
@@ -112,10 +117,6 @@ Enables/disables the travel entry module that currently allows German servers to
 **`DASHBOARD`**
 
 Enables/disables the dashboard screen that is shown to users with access to at least one of the dashboards.
-
-**`DELETE_PERMANENT`**
-
-Enables/disabled permanent deletion of core entities (case / contact / event / event part. / immunization / travel entry)
 
 ## Feature Extensions
 
@@ -230,6 +231,26 @@ Activates an alternative option in the duplicate person dialog that allows users
 **`EDIT_INFRASTRUCTURE_DATA`**
 
 Allows users with the respective user rights to create, edit, import, and archive continents, subcontinents, countries, regions, districts, and communities.
+
+**`DELETE_PERMANENT`**
+
+Enables/disabled permanent deletion of core entities (case / contact / event / event part. / immunization / travel entry)
+
+**`AUTOMATIC_ARCHIVING`**
+
+Enables/disables the automatic archiving of core entities. There is one of these feature types per core entity.
+
+>**Supported Properties**  
+>
+>`THRESHOLD_IN_DAYS`: The amount of days since the last change date after which the entitiy will be archived: *Expected value:* Integer
+
+>**Entity types**
+> 
+> CASE, CONTACT, EVENT, EVENT_PARTICIPANT, IMMUNIZATION, TRAVEL_ENTRY
+
+**`EDIT_ARCHIVED_ENTITIES`**
+
+Allows users with the respective rights to edit archived core entities.
 
 ## Additional Features
 
