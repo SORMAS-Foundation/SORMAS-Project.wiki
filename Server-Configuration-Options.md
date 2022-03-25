@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/03/25) Added `audit.logger.config, `audit.source.site` and `sormas2sormas.districtExternalId`; Removed `daysAfterCaseGetsArchived` and `daysAfterEventGetsArchived`
 * (2022/03/04) Added `interface.patientdiary.tokenLifetime`, `map.tiles.url` and `map.tiles.attribution`
 * (2022/01/20) Added `sormasStats.url`, `interface.patientdiary.acceptPhoneContact`, `interface.patientdiary.frontendAuthurl` and `survnet.versionEndpoint`
 * (2021/11/08) Added `central.location.sync`, removed `sormas2sormas.retainCaseExternalToken`
@@ -147,18 +148,6 @@ Determines whether cases are automatically classified according to a specific ru
 *Default: true*  
 *Possible Values: true, false*
 
-**`daysAfterCaseGetsArchived`**
-
-Number of days without any changes after which a case is automatically archived. Archived entities are still viewable and editable by authorized users, but are excluded from the main directories.
-
-*Default: 90*  
-
-**`daysAfterEventGetsArchived`**
-
-Number of days without any changes after which an event is automatically archived. Archived entities are still viewable and editable by authorized users, but are excluded from the main directories.
-
-*Default: 90*
-
 **`daysAfterSystemEventGetsDeleted`**
 
 Number of days after which system events are deleted from the database. An example for a system event is the last date at which data from an external service was pulled.
@@ -203,6 +192,18 @@ Determines whether database logs storing the information which user changed whic
 
 *Default: true*  
 *Possible Values: true, false*
+
+**`audit.logger.config`**
+
+Config file path of the audit logger.
+
+*Possible Values: Any file system path, but preferably /opt/config/audit-logback.xml*
+
+**`audit.source.site`**
+
+Identifies the SORMAS instance in the audit log.
+
+*Possible Values: Any identifier, but preferably the host name*
 
 **`docgeneration.nullReplacement`**
 
@@ -409,6 +410,10 @@ Specifies whether the respective property is excluded from the data shared with 
 
 *Default: true*  
 *Possible Values: true, false*
+
+**`sormas2sormas.districtExternalId`**
+
+External ID of the district to which the cases/contacts will be assigned when accepting a share request.
 
 ## SurvNet Interface
 
