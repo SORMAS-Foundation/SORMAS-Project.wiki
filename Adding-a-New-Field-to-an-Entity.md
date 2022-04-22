@@ -21,6 +21,7 @@ It does **not** explain how to add list fields, new sections or concepts to SORM
    * Example values
    * Who is supposed to enter the field?
    * Who is supposed to read the field?
+   * Is it a required field?
 3. [Set up your local development environment](DEVELOPMENT_ENVIRONMENT.md)
 
 ## Adding the field to the SORMAS API
@@ -29,13 +30,14 @@ The SORMAS API is the heart of the data schema. Accordingly, this is where you h
 
 1. Identify the class where the field needs to be added. For most scenarios you will only need to have a look at CaseDataDto.java and all the fields used in there, e.g. SymptomsDto.
 2. Add the field as a private member of the class with a get- and set-method. In addition a static final String to be used as a constant to identify the field.
-3. If the field has pre-defined values add a enum in the package of the class. Have a look at one of the existing enums for reference.
-4. Add the caption to captions.properties and description to description.properties in the project resources. For enums add all values to enum.properties.
+3. Add needed annotations that configure the field's usage for different countries and diseases, validation (e.g. Size) and whether the field is required.
+4. If the field has pre-defined values add a enum in the package of the class. Have a look at one of the existing enums for reference.
+5. Add the caption to captions.properties and description to description.properties in the project resources. For enums add all values to enum.properties.
    ```.properties
    Symptoms.soreThroat = Sore throat/pharyngitis
    ```
-5. When you made additions/changes on keys in ``captions.properties``, ``strings.properties`` or ``validations.properties`` you have to run ``I18nConstantGenerator`` (run as ... Java Application) to update the corresponding Constants classes.
-6. *Very important*: We have now officially made a change to the API which likely means that old versions are no longer fully compatible.
+6. When you made additions/changes on keys in ``captions.properties``, ``strings.properties`` or ``validations.properties`` you have to run ``I18nConstantGenerator`` (run as ... Java Application) to update the corresponding Constants classes.
+7. *Very important*: We have now officially made a change to the API which likely means that old versions are no longer fully compatible.
    When data with the new field is sent to a mobile device with an old version, it will not know about the field and the data is lost on the device.
    When the data is send back to the server the empty field may override any existing data and it's now also lost on the server itself.
    To avoid this the following has to be done:
@@ -56,6 +58,8 @@ Accordingly it's necessary to extend the persistence logic with the new field.
         return soreThroat;
     }
    ```
+
+In the backend we only add not null constraints to basic meta data fields like id, uuid, changedate and similar, **NOT** to content data fields (e.g. first name) that are marked as required in the API. Checks on whether those fields are filled are done in the SORMAS backend, not in the database.
 
 In addition to this the sormas_schema.sql file in sormas-base/sql has to be extended:
 
