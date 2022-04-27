@@ -21,8 +21,10 @@ In addition it is available for:
 * Task: Tasks can be archived independently from the related core entity (e.g. case).
 * Event Group: Event groups are neither considered a core nor an infrastructure entity but still need to be archivable.
 
-Special:
+Special archiving rules:
 
+* Archiving a case also archived all of it's resulting contacts
+* Archiving an event also archives all of it's event participants
 
 ## Manual archiving
 
