@@ -3,9 +3,12 @@ Entities can either be **manually deleted** by a user using the UI or **automati
 There are two types of manual deletion. Which one is used depends on the entity that is deleted by the user.
 
 ## Manual Soft-deletion
-Soft-deletion applies to all [**core entities**](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model#core-data) and also samples and pathogen tests.
 
-TBD: It should also be possible to revert the deletion of entities #
+When an entity is soft-deleted it is not removed from the database. Instead it's just flagged as deleted, so the entity and all child entity are no longer visible to users.
+
+It applies to all [**core entities**](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model#core-data) and also samples and pathogen tests.
+
+**To be done**: When an entity is soft-deleted the user has to give a reason why the entity is deleted. In addition users that have the right to delete entities should also be able to display those entities using a dedicated filter in the directory views. This allows them to review deletions done by other users and to revert the deletion if needed.
 
 ### How soft deletion works
 
