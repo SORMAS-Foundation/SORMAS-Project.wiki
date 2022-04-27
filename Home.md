@@ -15,6 +15,7 @@ Welcome to the SORMAS GitHub Wiki!
 * [Adding a New Field to an Entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Field-to-an-Entity)
 
 ## User Guides
+* [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving)
 * [Duplicate Detection Mechanism](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism)
 
 ## Campaign Management
