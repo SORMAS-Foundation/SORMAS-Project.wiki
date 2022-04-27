@@ -248,6 +248,8 @@ Enables/disables the automatic archiving of core entities. There is one of these
 > 
 > CASE, CONTACT, EVENT, EVENT_PARTICIPANT, IMMUNIZATION, TRAVEL_ENTRY
 
+See [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving) for more details on how archiving works.
+
 ### EDIT_ARCHIVED_ENTITIES
 
 Allows users with the respective rights to edit archived core entities.
