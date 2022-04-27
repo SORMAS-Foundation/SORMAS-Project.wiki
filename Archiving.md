@@ -23,15 +23,15 @@ In addition it is available for:
 
 Special archiving rules:
 
-* Archiving a case also archived all of it's resulting contacts
-* Archiving an event also archives all of it's event participants
+* Archiving a case also archives all of its resulting contacts
+* Archiving an event also archives all of its event participants
 
 ## Manual archiving
 
 Manually archiving an entity via the SORMAS UI is one of two ways to archive an entity in the way described above.
-In addition to archiving the entity it-self, manual (de-)archiving offers the following convenience funtionality to the user:
+In addition to archiving the entity itself, manual (de-)archiving offers the following convenience functionality to the user:
 
-* When archiving a case the systems allows the user to choose whether all resulting contacts should be archived or not.
+* When archiving a case the systems allows the user to choose whether all resulting contacts should be archived or not
 
 ## Automatic archiving
 
