@@ -1,6 +1,6 @@
 This describes the differences between **soft-deletion** and **permanent deletion**.
 Entities can either be **manually deleted** by a user using the UI or **automatically** based on configurable deletion rules.
-The are two types of manual deletion. Which one is used depends on the entity that is deleted by the user.
+There are two types of manual deletion. Which one is used depends on the entity that is deleted by the user.
 
 ## Manual Soft-deletion
 Soft-deletion applies to all [**core entities**](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model#core-data) and also samples and pathogen tests.
@@ -90,7 +90,8 @@ Automatic permanent deletion of travel entries, 14 days after date of arrival:\
 
 ### Automatic deletion in the UI
 
-TODO: Describe how it's displayed
+When a user open's a core entity in the UI the system will display the calculated deletion date of the entity.
+![grafik](https://user-images.githubusercontent.com/23217632/165554476-b2e7bd13-1732-4745-94e6-7c7b96c448d2.png)
 
 ## Additional Information
 
