@@ -31,7 +31,7 @@ Special archiving rules:
 Manually archiving an entity via the SORMAS UI is one of two ways to archive an entity in the way described above.
 In addition to archiving the entity itself, manual (de-)archiving offers the following convenience functionality to the user:
 
-* When archiving a case the systems allows the user to choose whether all resulting contacts should be archived or not
+* When archiving a case the system allows the user to choose whether all resulting contacts should be archived or not
 
 ## Automatic archiving
 
