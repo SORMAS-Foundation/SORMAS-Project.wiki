@@ -5,7 +5,8 @@ The purpose of archiving is to **hide** an entity **from the default directory v
 Technically, **archiving is just a flag** in the archived entity that leads to the entity no longer being display in directory views.
 This also affects child entities of the archived entity: A task or sample of an archived case or contact will not be displayed in the directory of active tasks and samples.
 
-* Archived entities can also be de-archived when they need to be worked on again.
+* Archiving set's the end of processing date of the entity to the date the entity has been modified last, the system also considers related child entities, e.g. symptoms, health conditions, samples, visits, the person, etc. of a case.
+* Archived entities can also be de-archived when they need to be worked on again. The user has to provide a reason for this.
 * Each directory view offers a drop-down that allows displaying those archived entities.
 * References to other non-archived entities (e.g. from an archived contact to a not-archived case) still stay in place.
 * Archived entities are not synced to the mobile device.
