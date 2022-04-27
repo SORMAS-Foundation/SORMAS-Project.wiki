@@ -1,5 +1,5 @@
-This describes the differences between soft-deletion and permanent deletion.
-Entities can either be manually deleted by a user using the UI or automatically based on configurable deletion rules.
+This describes the differences between **soft-deletion** and **permanent deletion**.
+Entities can either be **manually deleted** by a user using the UI or **automatically** based on configurable deletion rules.
 The are two types of manual deletion. Which one is used depends on the entity that is deleted by the user.
 
 ## Manual Soft-deletion
