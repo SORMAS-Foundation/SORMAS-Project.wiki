@@ -9,14 +9,15 @@ Welcome to the SORMAS GitHub Wiki!
 * [Customizing the Name and Icon of the Android App](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizing-the-Name-and-Icon-of-the-Android-App)
 * [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
 
+## Technical User Guides
+* [Date Model](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model)
+* [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving)
+* [Duplicate Detection Mechanism](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism)
+
 ## Development Guides
 * [Development/Review Checklist](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Development-and-Review-Checklist)
 * [Adding a New Disease](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Disease)
 * [Adding a New Field to an Entity](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-a-New-Field-to-an-Entity)
-
-## Technical User Guides
-* [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving)
-* [Duplicate Detection Mechanism](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism)
 
 ## Campaign Management
 * [Creating Form Definitions for Campaigns](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Form-Definitions-for-Campaigns)
