@@ -6,11 +6,11 @@ Technically, **archiving is just a flag** in the archived entity that leads to t
 This also affects child entities of the archived entity: A task or sample of an archived case or contact will not be displayed in the directory of active tasks and samples.
 
 * Archived entities can also be de-archived when they need to be worked on again.
-* Each directory view offers a drop-down that allows displaying those archived entites.
+* Each directory view offers a drop-down that allows displaying those archived entities.
 * References to other non-archived entities (e.g. from an archived contact to a not-archived case) still stay in place.
-* Archived entites are not synced to the mobile device.
+* Archived entities are not synced to the mobile device.
 * Optional: Archived entities are not considered for duplicate detection - see [Duplicate Detection Mechanisms](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism#persons).
-* Optional: Archived entites are read-only if the related feature type is set - see [Feature Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Feature-Configuration-Options#edit_archived_entities)
+* Optional: Archived entities are read-only if the related feature type is set - see [Feature Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Feature-Configuration-Options#edit_archived_entities)
 
 ## Archivable entities
 
@@ -42,6 +42,6 @@ This is supported only for core entities, but not for Campaigns.
 Automatic archiving is executed by a nightly cron service that is doing the following for every entity type:
 
 1. Identify the reference date for automatic archiving (e.g. today minus 90 days)
-2. Identify all entities of the type that have not been modified after that reference date. To idenfity when the entity has been modified last, the system also considers related child entites, e.g. symptoms, health conditions, samples, visits, the person, etc. of a case.
+2. Identify all entities of the type that have not been modified after that reference date. To identify when the entity has been modified last, the system also considers related child entities, e.g. symptoms, health conditions, samples, visits, the person, etc. of a case.
 3. All identified entities are archived.
 
