@@ -1,6 +1,6 @@
 ## Basics
 
-The purpose of archiving is to **hide **an entity **from the default directory views** for day-to-day work, but still keep it in the system so it can be referenced by other entities and looked into when needed.
+The purpose of archiving is to **hide** an entity **from the default directory views** for day-to-day work, but still keep it in the system so it can be referenced by other entities and looked into when needed.
 
 Technically, **archiving is just a flag** in the archived entity that leads to the entity no longer being display in directory views.
 This also affects child entities of the archived entity: A task or sample of an archived case or contact will not be displayed in the directory of active tasks and samples.
