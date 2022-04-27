@@ -39,7 +39,7 @@ Based on a [Feature Configuration](https://github.com/hzi-braunschweig/SORMAS-Pr
 
 This is supported only for core entities, but not for Campaigns.
 
-Automatic archiving is exectued by a nightly cron service that is doing the following for every entity type:
+Automatic archiving is executed by a nightly cron service that is doing the following for every entity type:
 
 1. Identify the reference date for automatic archiving (e.g. today minus 90 days)
 2. Identify all entities of the type that have not been modified after that reference date. To idenfity when the entity has been modified last, the system also considers related child entites, e.g. symptoms, health conditions, samples, visits, the person, etc. of a case.
