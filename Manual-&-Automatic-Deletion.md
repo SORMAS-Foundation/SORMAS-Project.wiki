@@ -29,24 +29,14 @@ It applies to all [**core entities**](https://github.com/hzi-braunschweig/SORMAS
 
 ## Manual Permanent Deletion
 
-All entities that don't support soft-deletion are permanently deleted.
-This applies to the following entities:
+Children of those core entities are considered "content data" (similar to the text in a field) and don't support soft-deletion. When users delete this data it is permanently deleted from the database.
+
+This applies to the following entities, all of which are managed in lists and are direct or indirect children of a core entity:
 
 * Action, ActivityAsCase, AdditionalTest, ClinicalVisit, EventGroup, Exposure, Location (addresses), PersonContactDetail, Prescription, PreviousHospitalization, SurveillanceReport, Task, Treatment, Visit
 * Document: Will be marked as deleted first. The actual deletion is done by a nightly cronjob
 
-### How permanent deletion works
-
-The following is done when permanently deleting a core entity:
-
-1. Children are deleted form the database, e.g. Tasks, Samples, Documents, Treatments, Prescriptions, ClinicalVisits, Visits.
-   For Samples and Visits this is only done when they are no longer used by other entities
-2. SORMAS2SORMAS sharing meta data is deleted
-3. For cases and events that are shared with external surveillance tools a deletion request is sent
-4. Cases and contacts are unlinked from merged cases/contacts
-5. Links to other entities are removed (see how soft-deletion works above)
-6. The entity itself is deleted from the database
-7. When deleting an entity from the database the related history table entries are automatically deleted as-well.
+**Important**: Since the deletion of history data is done by a database trigger it means that deleting the history of those entries will also be deleted.
 
 ## Automatic Deletion
 
@@ -61,16 +51,6 @@ The deletion is configured using the following parameters.
 * Deletion period in days with a minimum of 7.
 * Subset of fields to be deleted - TBD [Extend deletion configuration for field-wise deletion #7716](https://github.com/hzi-braunschweig/SORMAS-Project/issues/7716)
 
-### How automatic deletion works
-
-A nightly cronjob executes the following for each deletion rule of each entity type that supports automatic deletion:
-
-1. Identify the date for automatic deletion (e.g. today minus 90 days)
-2. Identify all entities whose deletion reference date is older (see below)
-3. All identified entities are deleted permanently as described in the section for manual permanent deletion
-
-Afterwards all persons that are no longer referenced by a core entity are permanently deleted as-well.
-
 ### Deletion References
 
 * CREATION: Takes the **creationDate** of the entity as reference
@@ -79,6 +59,29 @@ Afterwards all persons that are no longer referenced by a core entity are perman
   TBD: Take the **endOfProcessDate** instead #
 * MANUAL_DELETION: Takes the **changeDate of entities that were soft-deleted**.\
   This allows the automatic permanent deletion of those entities after a short period of time that allows a dedicated user to review the deletion.
+
+### How automatic deletion works
+
+A nightly cronjob executes the following for each deletion rule of each entity type that supports automatic deletion:
+
+1. Identify the date for automatic deletion (e.g. today minus 90 days)
+2. Identify all entities whose deletion reference date is older
+3. All identified entities are deleted permanently as described in the section for manual permanent deletion
+
+Afterwards all persons that are no longer referenced by a core entity are permanently deleted as-well.
+
+### How permanent deletion works
+
+The following is done when permanently deleting a core entity:
+
+1. Children are deleted form the database, e.g. Tasks, Samples, Documents, Treatments, Prescriptions, ClinicalVisits, Visits.
+   For Samples and Visits this is only done when they are no longer used by other entities
+2. SORMAS2SORMAS sharing meta data is deleted
+3. For cases and events that are shared with external surveillance tools a deletion request is sent
+4. Cases and contacts are unlinked from merged cases/contacts
+5. Links to other entities are removed (see how soft-deletion works above)
+6. The entity itself is deleted from the database
+7. When deleting an entity from the database the related history table entries are automatically deleted as-well.
 
 ### Example Deletion Configuration
 
