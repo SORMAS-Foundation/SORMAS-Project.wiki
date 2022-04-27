@@ -14,7 +14,7 @@ This also affects child entities of the archived entity: A task or sample of an 
 
 ## Archivable entities
 
-Available for all **core entities** and **infrastructure entities**.
+Available for all [**core entities**](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model#core-data) and [**infrastructure entities**](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model#infrastructure-data).
 
 In addition it is available for:
 
