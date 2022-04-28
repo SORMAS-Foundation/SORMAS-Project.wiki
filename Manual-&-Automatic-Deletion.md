@@ -46,7 +46,7 @@ Currently those rules can only be defined by accessing the database. By default 
 
 The deletion is configured using the following parameters.
 
-* Entity type: Automatic deletion is available for all core entities
+* Entity type: Automatic deletion is available for all core entities (except campaigns)
 * Deletion reference (see below)
 * Deletion period in days with a minimum of 7.
 * Subset of fields to be deleted - TBD [Extend deletion configuration for field-wise deletion #7716](https://github.com/hzi-braunschweig/SORMAS-Project/issues/7716)
