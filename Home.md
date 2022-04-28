@@ -10,7 +10,7 @@ Welcome to the SORMAS GitHub Wiki!
 * [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
 
 ## Technical User Guides
-* [Date Model](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model)
+* [Data Model](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model)
 * [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving)
 * [Manual & Automatic Deletion](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Manual-&-Automatic-Deletion)
 * [Duplicate Detection Mechanism](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Duplicate-Detection-Mechanism)
