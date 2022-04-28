@@ -55,8 +55,8 @@ The deletion is configured using the following parameters.
 
 * CREATION: Takes the **creationDate** of the entity as reference
 * ORIGIN: Only implemented for travel entries. Takes the **dateOfArrival**
-* END: Take the **changeDate** of the entity as reference.\
-  TBD: Take the **endOfProcessDate** instead [Automatic deletion based on end of process date instead of change date #8996](https://github.com/hzi-braunschweig/SORMAS-Project/issues/8996)
+* END: Take the **endOfProcessDate** of the entity as reference\
+  TBD: [Automatic deletion based on end of process date instead of change date #8996](https://github.com/hzi-braunschweig/SORMAS-Project/issues/8996)
 * MANUAL_DELETION: Takes the **changeDate of entities that were soft-deleted**.\
   This allows the automatic permanent deletion of those entities after a short period of time that allows a dedicated user to review the deletion.
 
