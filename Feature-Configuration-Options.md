@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/05/10) Removed `DELETE_PERMANENT`
 * (2022/03/25) Added `AUTOMATIC_ARCHIVING` and `EDIT_ARCHIVED_ENTITIES`
 * (2022/03/07) Added `DELETE_PERMANENT`
 * (2022/03/01) Added `ALLOW_FREE_EDITING` property to `TASK_MANAGEMENT`
@@ -231,10 +232,6 @@ Activates an alternative option in the duplicate person dialog that allows users
 ### EDIT_INFRASTRUCTURE_DATA
 
 Allows users with the respective user rights to create, edit, import, and archive continents, subcontinents, countries, regions, districts, and communities.
-
-### DELETE_PERMANENT
-
-Enables/disabled permanent deletion of core entities (case / contact / event / event part. / immunization / travel entry)
 
 ### AUTOMATIC_ARCHIVING
 
