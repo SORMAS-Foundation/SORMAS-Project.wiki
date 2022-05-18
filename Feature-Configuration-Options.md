@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/05/18) Added `LIMITED_SYNCHRONIZATION`
 * (2022/05/10) Removed `DELETE_PERMANENT`
 * (2022/03/25) Added `AUTOMATIC_ARCHIVING` and `EDIT_ARCHIVED_ENTITIES`
 * (2022/03/07) Added `DELETE_PERMANENT`
@@ -250,6 +251,14 @@ See [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archivin
 ### EDIT_ARCHIVED_ENTITIES
 
 Allows users with the respective rights to edit archived core entities.
+
+### LIMITED_SYNCHRONIZATION
+
+Enables/disables the limited synchronization to the mobile app.
+
+>**Supported Properties**  
+>
+>`EXCLUDE_NO_CASE_CLASSIFIED_CASES`: If enabled, cases classified as "Not a case" that have not been created by the user themselves on the mobile app are not synchronized to the mobile app. *Expected values:* true, false
 
 ## Additional Features
 
