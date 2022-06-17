@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/06/17) Renamed `LAB_MESSAGES` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
 * (2022/05/18) Added `LIMITED_SYNCHRONIZATION`
 * (2022/05/10) Removed `DELETE_PERMANENT`
 * (2022/03/25) Added `AUTOMATIC_ARCHIVING` and `EDIT_ARCHIVED_ENTITIES`
@@ -168,9 +169,9 @@ Allows users to hierarchically structure events by setting them as superordinate
 
 Allows users to add additional tests (e.g. to document blood values) to samples.
 
-### LAB_MESSAGES
+### EXTERNAL_MESSAGES
 
-Enables/disables receiving and processing lab messages from an external laboratory information and management system.
+Enables/disables receiving and processing external messages e.g. from an external laboratory information and management system.
 
 *This feature requires the SAMPLES_LAB feature to be enabled*
 
@@ -216,9 +217,9 @@ Allows events to be shared together with event participants through SORMAS2SORMA
 
 *This feature requires the EVENT_SURVEILLANCE feature to be enabled*
 
-### SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES
+### SORMAS_TO_SORMAS_SHARE_EXTERNAL_MESSAGES
 
-Allows lab messages to be shared through SORMAS2SORMAS while processing them.
+Allows external messages to be shared through SORMAS2SORMAS while processing them.
 
 *This feature requires the LAB_MESSAGES feature to be enabled*
 
