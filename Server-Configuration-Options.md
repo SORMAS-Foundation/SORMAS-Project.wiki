@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/06/17) Changed example value for `interface.demis.jndiName`
 * (2022/03/25) Added `audit.logger.config`, `audit.source.site` and `sormas2sormas.districtExternalId`; Removed `daysAfterCaseGetsArchived` and `daysAfterEventGetsArchived`
 * (2022/03/04) Added `interface.patientdiary.tokenLifetime`, `map.tiles.url` and `map.tiles.attribution`
 * (2022/01/20) Added `sormasStats.url`, `interface.patientdiary.acceptPhoneContact`, `interface.patientdiary.frontendAuthurl` and `survnet.versionEndpoint`
@@ -490,4 +491,4 @@ Configures whether the phone number is accepted for registering a person in the 
 
 JNDI name of the DEMIS adapter that is connected to this SORMAS instance. Specifies where additionally deployed modules are stored.
 
-*Example: java:global/sormas-demis-adapter/DemisLabResultsAdapter*
+*Example: java:global/sormas-demis-adapter/DemisMessageFacade*
