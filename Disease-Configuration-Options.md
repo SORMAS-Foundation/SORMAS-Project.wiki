@@ -38,8 +38,8 @@ Examples:
 
 The values are comma-separated. An example of the ageGroupsString for a disease would accordingly look like this:
 
-`0D_28D, 29D_2M, 3M_12M, 1Y_4Y, 5Y_15Y, 16Y`
+`0D_28D,29D_2M,3M_12M,1Y_4Y,5Y_15Y,16Y`
 
 The SQL to define this for Cholera:
 
-`UPDATE diseaseconfiguration SET primarydisease=true, casebased=false, agegroups='0D_28D, 29D_2M, 3M_12M, 1Y_4Y, 5Y_15Y, 16Y' WHERE disease = 'CHOLERA';`
+`UPDATE diseaseconfiguration SET primarydisease=true, casebased=false, agegroups='0D_28D,29D_2M,3M_12M,1Y_4Y,5Y_15Y,16Y' WHERE disease = 'CHOLERA';`
