@@ -1,17 +1,21 @@
 **Important**: At this point only diseases that are already [defined in SORMAS](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/java/de/symeda/sormas/api/Disease.java) can be configured. 
-The configuration is done in the diseaseconfiguration database table. This table will automatically be filled with an entry for each disease after the server is started. This is also automatically done when new diseases are added to SORMAS.
+
+SORMAS supports a wide range of diseases, and not all of those might be relevant to every SORMAS instance or might be used in a different context. As with features, configuring diseases is currently only possible directly in the database via the `diseaseconfiguration` table. All diseases have a default value for each of their properties that is applied when the respective database entry is empty.
+Changing these entries overrides that default value. Unlike with features, disease configurations are cached and therefore require you to restart the server before they are applied.
+
+**Important**: If you're using the mobile app, you also need to update the `changedate `to the current date and time whenever you change a disease configuration! Otherwise the mobile applications will not be notified about the change.
 
 The following fields can be configured. If a field is not in defined the default value will be used.
 
-* Boolean active: Defines whether the disease is used in SORMAS at all. E.g. it's possible to use SORMAS only for a single disease by disabling all other diseases.
-* Boolean primaryDisease: Primary diseases can be selected when creating a case or contact. Secondary diseases are currently only used for pathogen tests.
-* Boolean caseBased: Is the disease used for case based surveillance or for aggregated reporting?
-* Boolean followUpEnabled: Defines whether follow-up visits are done for cases and contacts of the disease.
-* Integer followUpDuration: Defines a follow-up duration in days to automatically calculate the follow-up until date for **contacts**.
-* Integer caseFollowUpDuration: Defines a follow-up duration in days to automatically calculate the follow-up until date for **cases**.
-* Integer eventParticipantFollowUpDuration: Defines a follow-up duration in days to automatically calculate the follow-up until date for **event participants**.
-* Boolean extendedClassification: Use dedicated fields for clinical, epidemilogical and laboratory confirmation to classify a case.
-* Boolean extendedClassificationMulti: Only relevant when extendedClassification is used. When this is set to false another field called "basis for confirmation" is used to define which of the three confirmation fields is relevant for the classification.
+* Boolean **`active`**: Defines whether the disease is used in SORMAS at all. E.g. it's possible to use SORMAS only for a single disease by disabling all other diseases.
+* Boolean **`primaryDisease`**: Primary diseases can be selected when creating a case or contact. Secondary diseases are currently only used for pathogen tests.
+* Boolean **`caseBased`**: Case-based diseases can be used to create cases while non-case-based diseases can be used for aggregate reporting.
+* Boolean  **`followUpEnabled`**: Whether follow-up is enabled for this disease, i.e. the follow-up status can be managed and visits can be created.
+* Integer **`followUpDuration`**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **contacts**.
+* Integer **`caseFollowUpDuration`:**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **cases**.
+* Integer **`eventParticipantFollowUpDuration`**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **event participants**. Please note that event participant follow-up is not yet implemented.
+* Boolean **`extendedClassification`**: Use dedicated fields for clinical, epidemilogical and laboratory confirmation to classify a case.
+* Boolean **`extendedClassificationMulti`**: Only relevant when extendedClassification is used. When this is set to false another field called "basis for confirmation" is used to define which of the three confirmation fields is relevant for the classification.
 * String ageGroupsString: Only relevant for primary disease that are not case-based. Define age groups to be used for aggregated reporting, as described below.
 
 ## Age group formatting
