@@ -1,6 +1,7 @@
 Welcome to the SORMAS GitHub Wiki!
 
 ## Server Customization
+* [Configuring and Customizing a SORMAS Server](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md)
 * [Server Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Server-Configuration-Options)
 * [Feature Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Feature-Configuration-Options)
 * [Disease Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Disease-Configuration-Options)
