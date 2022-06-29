@@ -3,8 +3,8 @@ Welcome to the SORMAS GitHub Wiki!
 ## Server Customization
 * [Server Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Server-Configuration-Options)
 * [Feature Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Feature-Configuration-Options)
+* [Disease Configuration Options](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Disease-Configuration-Options)
 * [Customizable Enumerations](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizable-Enumerations)
-* [Adding Disease Variants to a SORMAS Server](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Adding-Disease-Variants-to-a-SORMAS-Server)
 * [Customizing the Login and About Pages](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizing-the-Login-and-About-Pages)
 * [Customizing the Name and Icon of the Android App](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Customizing-the-Name-and-Icon-of-the-Android-App)
 * [Creating a SORMAS2SORMAS Certificate](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-a-SORMAS2SORMAS-Certificate)
