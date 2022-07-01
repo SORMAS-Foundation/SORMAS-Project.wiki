@@ -8,8 +8,8 @@ Changing these entries overrides that default value. Unlike with features, disea
 The following fields can be configured. If a field is not in defined the default value will be used.
 
 * Boolean **`active`**: Defines whether the disease is used in SORMAS at all. E.g. it's possible to use SORMAS only for a single disease by disabling all other diseases.
-* Boolean **`primaryDisease`**: Primary diseases can be selected when creating a case or contact. Secondary diseases are currently only used for pathogen tests.
 * Boolean **`caseBased`**: Case-based diseases can be used to create cases while non-case-based diseases can be used for aggregate reporting.
+* Boolean **`primaryDisease`**: Primary diseases can be selected when creating a case or contact. Secondary diseases are currently only used for pathogen tests. Only relevant for case-based diseases.
 * Boolean  **`followUpEnabled`**: Whether follow-up is enabled for this disease, i.e. the follow-up status can be managed and visits can be created.
 * Integer **`followUpDuration`**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **contacts**.
 * Integer **`caseFollowUpDuration`:**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **cases**.
