@@ -1,16 +1,10 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2022/08/23) Added `CASE_AND_CONTACT_BULK_ACTIONS`; Removed `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`; Added `SORMAS_TO_SORMAS_SHARE_CASES` and `SORMAS_TO_SORMAS_SHARE_CONTACTS`; Added new properties to `SORMAS_TO_SORMAS_SHARE_EVENTS`
 * (2022/06/17) Renamed `LAB_MESSAGES` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
 * (2022/05/18) Added `LIMITED_SYNCHRONIZATION`
 * (2022/05/10) Removed `DELETE_PERMANENT`
-* (2022/03/25) Added `AUTOMATIC_ARCHIVING` and `EDIT_ARCHIVED_ENTITIES`
-* (2022/03/07) Added `DELETE_PERMANENT`
-* (2022/03/01) Added `ALLOW_FREE_EDITING` property to `TASK_MANAGEMENT`
-* (2022/02/03) Added `DASHBOARD`
-* (2022/01/20) Added `AUTOMATIC_RESPONSIBILITY_ASSIGNMENT` property to `CASE_SURVEILANCE` and `CONTACT_TRACING`, added `ALLOW_FREE_FOLLOW_UP_OVERWRITE` property to `CONTACT_TRACING` and `CASE_FOLLOWUP`
-* (2021/12/01) Added information about properties, added `REDUCED` property to `IMMUNIZATION_MANAGEMENT`
-* (2021/11/08) Added `ADDITIONAL_TESTS`
 
 ## Table of Contents
 
@@ -205,15 +199,37 @@ If enabled, when sharing data with other SORMAS instances, a preview of the data
 
 *This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or EVENT_SURVEILLANCE feature to be enabled*
 
-### SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES
+### SORMAS_TO_SORMAS_SHARE_CASES
 
-Allows cases to be shared together with contacts and samples through SORMAS2SORMAS.
+Allows cases to be shared through SORMAS2SORMAS.
 
-*This feature requires either the CASE_SURVEILANCE, CONTACT_TRACING or SAMPLES_LAB feature to be enabled*
+>**Supported Properties**  
+>
+>`SHARE_ASSOCIATED_CONTACTS`: If enabled, allows users to share contacts alongside cases. *Expected values:* true, false  
+>`SHARE_SAMPLES`: If enabled, allows users to share samples alongside cases. *Expected values:* true, false  
+>`SHARE_IMMUNIZATIONS`: If enabled, allows users to share relevant immunizations alongside cases. *Expected values:* true, false
+
+*This feature requires the CASE_SURVEILANCE feature to be enabled*
+
+### SORMAS_TO_SORMAS_SHARE_CONTACTS
+
+Allows contacts to be shared through SORMAS2SORMAS.
+
+>**Supported Properties**  
+>
+>`SHARE_SAMPLES`: If enabled, allows users to share samples alongside contacts. *Expected values:* true, false  
+>`SHARE_IMMUNIZATIONS`: If enabled, allows users to share relevant immunizations alongside contacts. *Expected values:* true, false
+
+*This feature requires the CONTACT_TRACING feature to be enabled*
 
 ### SORMAS_TO_SORMAS_SHARE_EVENTS
 
 Allows events to be shared together with event participants through SORMAS2SORMAS.
+
+>**Supported Properties**  
+>
+>`SHARE_SAMPLES`: If enabled, allows users to share samples alongside events. *Expected values:* true, false  
+>`SHARE_IMMUNIZATIONS`: If enabled, allows users to share relevant immunizations alongside events. *Expected values:* true, false
 
 *This feature requires the EVENT_SURVEILLANCE feature to be enabled*
 
@@ -260,6 +276,16 @@ Enables/disables the limited synchronization to the mobile app.
 >**Supported Properties**  
 >
 >`EXCLUDE_NO_CASE_CLASSIFIED_CASES`: If enabled, cases classified as "Not a case" that have not been created by the user themselves on the mobile app are not synchronized to the mobile app. *Expected values:* true, false
+
+### CASE_AND_CONTACT_BULK_ACTIONS
+
+Enables/disables bulk editing of cases and contacts in the web app.
+
+>**Supported Properties**
+>
+>`S2S_SHARING`: Enables/disables bulk sharing cases and contacts via S2S. *Expected values:* true, false
+
+*This feature requires either the CASE_SURVEILANCE or CONTACT_TRACING feature to be enabled*
 
 ## Additional Features
 
