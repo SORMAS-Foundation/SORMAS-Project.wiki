@@ -9,6 +9,11 @@ The following enumerations and their properties can currently be customized in t
 * Properties:
   * `hasDetails`: Whether the "Disease variant details" field is shown when selecting this variant.  
 **Supported values:** true, false
+#### Occupation types
+* Data type: `OCCUPATION_TYPE`
+* Properties:
+  * `hasDetails`: Whether the "Occupation details" field is shown when selecting this occupation type.  
+**Supported values:** true, false
 #### Other specific event risk
 * Data type: `SPECIFIC_EVENT_RISK`
 
@@ -80,3 +85,6 @@ Some customizable enumerations can be further configured by adding content to th
 ```
 
 Additional properties would be added into the curly braces, with individual properties being separated by commas.
+
+## Default Values
+Some customizable enumerations have default values that are enabled on all systems and are translated via Crowdin, such as any fixed enum. For these values, the `defaultValue` column in the database is set to `true`. Manual translations are not needed for those, and it is still possible to disable them if you don't want to use them on your server.
