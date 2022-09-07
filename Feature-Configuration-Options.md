@@ -165,7 +165,7 @@ Allows users to add additional tests (e.g. to document blood values) to samples.
 
 ### EXTERNAL_MESSAGES
 
-Enables/disables automatic receiving and manual processing external messages e.g. from an external laboratory information and management system.
+Enables/disables automatic (nightly at 1:35 am) and manual receiving, as well as manual processing of external messages e.g. from an external laboratory information and management system.
 
 *This feature requires the SAMPLES_LAB feature to be enabled*
 
