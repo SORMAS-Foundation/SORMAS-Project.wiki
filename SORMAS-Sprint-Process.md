@@ -15,6 +15,5 @@ These backlogs are divided into different categories that describe the status of
 * **In Progress:** Issues that have been assigned to a contributor and for which development work has started.
 * **Waiting:** Issues for which work has been started but which have been put on hold, e.g. because action or feedback by an external contributor is required.
 * **Review:** Issues that have been resolved and are awaiting review by another contributor. In general, it is required that issues undergo both a functional as well as a code review by another core developer before they are merged into the development branch.
-* **Testing:** Issues that have been resolved, reviewed, and merged into the development branch, and are now waiting to be tested by QA on a central test instance. Issues in this lane are supposed to be closed.
-* **Done:** Issues that have been resolved, reviewed, merged and successfully tested (i.e. they satisfy the Definition of Done).
-
+* **Testing:** Issues that have been resolved, reviewed, merged and successfully tested (i.e. they satisfy the Definition of Done), and are now waiting to be re-tested/verified by QA on a central test instance. Issues in this lane are supposed to be closed, to carry appropriate labels and the milestone of the version to which they merged.
+* **Done:** Issues that have been closed and most often have been verified by QA is possible/feasible.
