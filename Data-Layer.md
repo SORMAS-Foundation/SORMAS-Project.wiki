@@ -1,3 +1,33 @@
+## General
+
+SORMAS is based on the [IDSR (Integrated Disease Surveillance and Response) framework](https://www.cdc.gov/globalhealth/healthprotection/idsr/index.html) and thus comes with quite specific process for case surveillance, contact tracing and similar.
+
+Based on that it is necessary to have an **explicit** data model that defines the core entities and their relations, as-well as **essential fields** like disease, report date, responsible region, classification.
+
+### UUID
+
+Universal Unique Identifiers are used to uniquely identify all entities. The corresponding Java implementation of the UUID is used to generate the 128-bit number. The UUID is generated uniquely and system-independently, which means that no central allocation system is required. The UUIDv4 implementation uses random numbers as the source. The Java implementation is SecureRandom, which uses an unpredictable value as the seed to generate random numbers to reduce the chance of collisions. In SORMAS, this number is represented as a Base32-encoded string (e.g. TFRGBU-UVB25S-VSUAFH-QLYFKKOA). The first 6 characters are used as a short ID in tables and other overviews.
+
+To be replaced with a standard UUID: https://github.com/hzi-braunschweig/SORMAS-Project/issues/7086
+
+### Report & creation date
+
+An important distinction in the system is between the report date and the creation date. The three core entities Case, Contact and Event each have a report date (reportDate). This represents when the information became known to those responsible. Independently of this, there is a creation date and a change date for each data object in the system, as well as, as a rule, an assigned creating user. This data cannot be edited by the user.
+
+### Disease & country specific data
+
+Fields that are only relevant for a subset of the available disease use the `@Diseases` annotation to define those diseases.
+Fields that are only relevant for a subset of countries use the `@HideForCountries` or `@HideForCountriesExcept` annotation.
+
+For enums there are currently two approaches:
+
+* Deprecated: Provide a getValues method that returns the values applicable for a disease and country.  
+  Example: ContactProximity
+* Use the CustomizableEnum class to define instance (e.g. country) specific values that can also be disease specific.  
+  Example: DiseaseVariant
+
+We are looking for ways on how to make this easier to individualize the data model for countries. One option may be to use openEHR to define and store the part of the data model that is not essential for the SORMAS processes. 
+
 ## Core Data
 
 An important basic principle is that apart from infrastructure data and personal data, all essential data in the system is event-based.
@@ -21,7 +51,8 @@ A sample & test can also be create from a LabMessage. LabMessages are sent or pu
 A contact represents that a person had contact with a case at a certain time. Different types of contact are distinguished (e.g. 15-minute facial contact) and divided into categories.
 For contacts, follow-up is carried out in the form of daily calls for the duration of the incubation period. During such a call or visit, the symptoms of the person are recorded. If necessary, a case can be created from a contact - both then refer to the same person.
 
-### Event (core), Event Participant (core) & Action: An event represents an occurrence in the real world (e.g. a concert or a flight) that is related to the spread of an infectious disease. An event can also represent a local outbreak.
+### Event (core), Event Participant (core) & Action
+An event represents an occurrence in the real world (e.g. a concert or a flight) that is related to the spread of an infectious disease. An event can also represent a local outbreak.
 All persons related to the event are documented as event participants in SORMAS. This in turn can result in a case, which then refers to the same person.
 Actions document measures that were taken in the context of the event. For example, the closure of a facility or informing the population about a local outbreak.
 
