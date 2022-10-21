@@ -12,6 +12,7 @@ Welcome to the SORMAS GitHub Wiki!
 
 ## Technical User Guides
 * [Data Model](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model)
+* [Auditing & Data History](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Auditing-&-Data-History)
 * [Pseudonymization](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Pseudonymization)
 * [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archiving)
 * [Manual & Automatic Deletion](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Manual-&-Automatic-Deletion)
