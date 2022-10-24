@@ -12,6 +12,7 @@ Welcome to the SORMAS GitHub Wiki!
 
 ## Technical User Guides
 * [Architecture](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Architecture)
+* [Project Structure](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/README.md#project-structure)
 * [Data Model](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Data-Model)
 * [Auditing & Data History](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Auditing-&-Data-History)
 * [Pseudonymization](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Pseudonymization)
