@@ -1,5 +1,6 @@
 ## Architecture Overview
 ![SORMAS-Architecture](https://user-images.githubusercontent.com/23217632/197534980-0682a076-920a-418f-a27c-23fe76ffcba1.png)
+[Source](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-base/doc/sormas-architecture.drawio)
 
 SORMAS is a server-based system written primarily in Java and Javascript. The SORMAS architecture is divided into three layers:
 
