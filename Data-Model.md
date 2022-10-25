@@ -36,6 +36,7 @@ A case, for example, does not represent a person, but the fact that a person has
 Those events are the core parts of the data model. The relevant data entities are display in dark blue in the following diagram:
 
 ![grafik](https://user-images.githubusercontent.com/23217632/165512960-c4fa08c2-ffa4-4490-aecf-8f8bd5e04698.png)
+[Source](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-base/doc/sormas-data-core.drawio)
 
 ### Person
 The person represents a human being in the system. This includes basic personal data, such as name, date of birth and gender, as well as contact details, occupation information and more. A person's data can be recorded, for example, in the context of contact with a sick person, and can subsequently be used if the person becomes sick themselves.
@@ -68,6 +69,7 @@ Tasks are used to manage and document tasks to be completed by SORMAS users. Thi
 ## Infrastructure Data
 
 ![grafik](https://user-images.githubusercontent.com/23217632/165512908-1b2caf86-a92b-47e4-8191-4b35a21e3af7.png)
+[Source](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-base/doc/sormas-data-infrastructure.drawio)
 
 ### Area, Region, District, Community
 These four data types represent the regional division of a country. Typically, the allocation is based on areas of responsibility within the health system.
