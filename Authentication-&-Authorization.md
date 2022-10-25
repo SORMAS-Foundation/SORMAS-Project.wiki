@@ -5,10 +5,36 @@
 
 ## Authentication Mechanisms
 
-SORMAS comes with two authentication mechanisms:
+SORMAS comes with two authentication mechanisms, configures via the `authentication.provider` property in the `sormas.properties` file.
 
-1. Keycloak as authentication provider: This is the default setup and has to be used by any production system.
-2. SORMAS JEE authentication realm: This is a legacy authentication mechanism that should only be used on development systems.
+1. Keycloak: This is the default setup and has to be used by any production system.
+2. SORMAS JEE authentication realm: This is a legacy authentication mechanism that should only be used by development systems.
+
+### KEYCLOAK
+
+Obtains and validates the sessions/requests trough a Keycloak instance.
+
+Keycloak doesn't handle any roles, those are still managed by the Sormas system.
+
+The authentication mechanism is implemented in the following modules:
+
+#### sormas-rest
+
+* Validates all the requests trough the Keycloak OIDC Filter https://www.keycloak.org/docs/latest/securing_apps/#_servlet_filter_adapter
+* Configuration of Keycloak is provided trough Payara MicroProfile properties
+* Depending on how the sormas-rest Keycloak client is configured, it can accept Bearer and Basic or only Bearer Authorization
+  * If Basic authorization is enabled, the mobile app doesn't need to implement any Oauth2 flows for Obtaining the Access Token of the user, and can use the same approach as it uses with the Sormas Authentication Provider
+
+#### sormas-ui
+
+* Obtains the OpenID configuration and performs the OAuth flow by using the OpenIdAuthenticationMechanism provided by Payara https://docs.payara.fish/community/docs/5.201/documentation/payara-server/public-api/openid-connect-support.html, https://blog.payara.fish/openid-connect-in-the-payara-platform-5.183
+* Configuration of the OpenIdAuthenticationMechanism is done trough Payara MicroProfile properties
+
+#### sormas-backend
+
+* Synchronization of users and management of credentials from SORMAS to keycloak
+* To do so performs a server-side authentication with Keycloak and obtains a service account token
+* Configuration of Keycloak is provided trough Payara MicroProfile properties 
 
 ## User Management
 
