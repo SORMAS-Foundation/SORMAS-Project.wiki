@@ -22,8 +22,8 @@ The authentication mechanism is implemented in the following modules:
 
 * Validates all the requests trough the Keycloak OIDC Filter https://www.keycloak.org/docs/latest/securing_apps/#_servlet_filter_adapter
 * Configuration of Keycloak is provided trough Payara MicroProfile properties
-* Depending on how the sormas-rest Keycloak client is configured, it can accept Bearer and Basic or only Bearer Authorization
-  * If Basic authorization is enabled, the mobile app doesn't need to implement any Oauth2 flows for Obtaining the Access Token of the user, and can use the same approach as it uses with the Sormas Authentication Provider
+* Depending on how the sormas-rest Keycloak client is configured, it can accept Bearer and Basic or only Bearer authorization
+  * If Basic authorization is enabled, the mobile app doesn't need to implement any Oauth2 flows for obtaining the access token of the user and can use the same approach as it uses with the SORMAS realm
 
 #### sormas-ui
 
@@ -35,6 +35,10 @@ The authentication mechanism is implemented in the following modules:
 * Synchronization of users and management of credentials from SORMAS to keycloak
 * To do so performs a server-side authentication with Keycloak and obtains a service account token
 * Configuration of Keycloak is provided trough Payara MicroProfile properties 
+
+### SORMAS realm
+
+Provides a `basic auth` authorization using a JEE auth realm.
 
 ## User Management
 
