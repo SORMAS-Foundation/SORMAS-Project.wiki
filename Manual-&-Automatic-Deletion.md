@@ -87,12 +87,14 @@ The following is done when permanently deleting a core entity:
 
 Automatic permanent deletion of manually soft-deleted cases after 90 days:\
 `entityType: CASE, deletionReference: MANUAL_DELETION, deletionPeriod: 90`
+SQL for all entities: `UPDATE public.deletionconfiguration SET deletionperiod=90 WHERE deletionreference='MANUAL_DELETION';`
 
 Automatic permanent deletion of cases 10 years after end of processing:\
 `entityType: CASE, deletionReference: END, deletionPeriod: 3650`
 
 Automatic permanent deletion of travel entries, 14 days after date of arrival:\
 `entityType: TRAVEL_ENTRY, deletionReference: ORIGIN, deletionPeriod: 14`
+SQL: `UPDATE public.deletionconfiguration SET deletionreference='ORIGIN', deletionperiod=14 WHERE entitytype='TRAVEL_ENTRY' and deletionreference IS NULL;`
 
 ### Automatic deletion in the UI
 
