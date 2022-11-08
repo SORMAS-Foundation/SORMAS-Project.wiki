@@ -19,6 +19,6 @@ Additional auxiliary modules provide uniform solutions for importing and exporti
 In the **data layer**, a relational Postgres database is used. Access to it is via the Java Persistence API, which is implemented by Hibernate.
 
 SORMAS backend, ReST and Vaadin web application are relying on **Jakarta EE** libraries (jax-rs, JPA, EJB).
-The open source application server **payara **is used as default.
+The open source application server **payara** is used as default.
 
 See [**project structure**](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/README.md#project-structure).
