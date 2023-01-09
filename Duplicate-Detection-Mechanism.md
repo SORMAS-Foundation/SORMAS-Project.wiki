@@ -24,6 +24,8 @@ Whenever a user tries to create data that involves persons - cases, contacts, or
 
 **Important: All of the above requirements are ignored** (except for the association requirement) if both persons have the **same passport number**.
 
+* The person similarity logic is also used when merging persons from the person directory to show a warning in case the persons are not similar.
+
 ## Cases
 
 When a user tries to create a case and a potentially duplicate person has been identified and selected, the system is additionally checked for similar cases of the selected person. A case is classified as a potential dupliate if it meets the following requirements. Any variable that is not specified for the created case is ignored in this calculation. Only cases that have not been marked as deleted are considered, including archived cases.
