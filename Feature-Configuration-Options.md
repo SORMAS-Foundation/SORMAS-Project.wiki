@@ -1,10 +1,9 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2023/01/27) Added the `MAX_CHANGE_DATE_PERIOD` property to `LIMITED_SYNCHRONIZATION`
 * (2022/08/23) Added `CASE_AND_CONTACT_BULK_ACTIONS`; Removed `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`; Added `SORMAS_TO_SORMAS_SHARE_CASES` and `SORMAS_TO_SORMAS_SHARE_CONTACTS`; Added new properties to `SORMAS_TO_SORMAS_SHARE_EVENTS`
 * (2022/06/17) Renamed `LAB_MESSAGES` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
-* (2022/05/18) Added `LIMITED_SYNCHRONIZATION`
-* (2022/05/10) Removed `DELETE_PERMANENT`
 
 ## Table of Contents
 
@@ -275,7 +274,8 @@ Enables/disables the limited synchronization to the mobile app.
 
 >**Supported Properties**  
 >
->`EXCLUDE_NO_CASE_CLASSIFIED_CASES`: If enabled, cases classified as "Not a case" that have not been created by the user themselves on the mobile app are not synchronized to the mobile app. *Expected values:* true, false
+>`EXCLUDE_NO_CASE_CLASSIFIED_CASES`: If enabled, cases classified as "Not a case" that have not been created by the user themselves on the mobile app are not synchronized to the mobile app. *Expected values:* true, false  
+>`MAX_CHANGE_DATE_PERIOD`: Amount of days in which an entity needs to have been changed in order to be synchronized to the mobile app. Unchanged data will also be removed from the mobile app according to this rule. Disabled if set to a value < 1. *Expected values:* Any integer above 0, or -1 to disable the property
 
 ### CASE_AND_CONTACT_BULK_ACTIONS
 
