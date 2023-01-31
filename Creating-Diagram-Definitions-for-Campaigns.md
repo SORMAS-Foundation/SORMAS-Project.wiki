@@ -1,5 +1,5 @@
 ## Introduction
-The Campaign module of SORMAS supports basic diagrams that can be displayed on the Campaign Dashboard and that are defined using the JSON format. As with [campaign form definitions](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Campaign-Form-Definition), there is currently no user interface to insert these diagrams into the database. Instead, the following script can be used to do so manually:
+The Campaign module of SORMAS supports basic diagrams that can be displayed on the Campaign Dashboard and that are defined using the JSON format. As with [campaign form definitions](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Form-Definitions-for-Campaigns), there is currently no user interface to insert these diagrams into the database. Instead, the following script can be used to do so manually:
 
 ```
 INSERT INTO campaigndiagramdefinition(id, uuid, changedate, creationdate, diagramid, diagramtype, diagramcaption)
