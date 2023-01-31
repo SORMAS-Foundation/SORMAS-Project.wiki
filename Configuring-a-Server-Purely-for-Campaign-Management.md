@@ -58,5 +58,5 @@ $$ LANGUAGE plpgsql
 ```
 
 ## Campaign definitions in the database
-* [Defining a campaign form](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Campaign-Form-Definition)
-* [Defining a campaign charts](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Campaign-Diagram-Definition)
+* [Creating form definitions](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Form-Definitions-for-Campaigns)
+* [Creating diagram definitions](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Creating-Diagram-Definitions-for-Campaigns)
