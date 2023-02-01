@@ -8,15 +8,16 @@ Changing these entries overrides that default value. Unlike with features, disea
 The following fields can be configured. If a field is not in defined the default value will be used.
 
 * Boolean **`active`**: Defines whether the disease is used in SORMAS at all. E.g. it's possible to use SORMAS only for a single disease by disabling all other diseases.
-* Boolean **`caseBased`**: Case-based diseases can be used to create cases while non-case-based diseases can be used for aggregate reporting.
 * Boolean **`primaryDisease`**: Primary diseases can be selected when creating a case or contact. Secondary diseases are currently only used for pathogen tests. Only relevant for case-based diseases.
+* Boolean **`caseSurveillanceEnabled`:**: Whether this disease can be used for data related to case surveillance, e.g. cases, contacts, or pathogen tests.
+* Boolean **`aggregateReportingEnabled`**: Whether this disease can be used for aggregate reporting.
 * Boolean  **`followUpEnabled`**: Whether follow-up is enabled for this disease, i.e. the follow-up status can be managed and visits can be created.
 * Integer **`followUpDuration`**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **contacts**.
 * Integer **`caseFollowUpDuration`:**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **cases**.
 * Integer **`eventParticipantFollowUpDuration`**: Defines a follow-up duration in days to automatically calculate the follow-up until date for **event participants**. Please note that event participant follow-up is not yet implemented.
 * Boolean **`extendedClassification`**: Use dedicated fields for clinical, epidemilogical and laboratory confirmation to classify a case.
 * Boolean **`extendedClassificationMulti`**: Only relevant when extendedClassification is used. When this is set to false another field called "basis for confirmation" is used to define which of the three confirmation fields is relevant for the classification.
-* String ageGroupsString: Only relevant for primary disease that are not case-based. Define age groups to be used for aggregated reporting, as described below.
+* String **`ageGroups`**: Only relevant for primary disease that are enabled for case surveillance. Define age groups to be used for aggregated reporting, as described below.
 
 ## Age group formatting
 
