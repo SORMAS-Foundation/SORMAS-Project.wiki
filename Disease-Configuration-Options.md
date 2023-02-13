@@ -1,4 +1,50 @@
-**Important**: At this point only diseases that are already [defined in SORMAS](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/java/de/symeda/sormas/api/Disease.java) can be configured. 
+**Important**: At this point only diseases that are already [defined in SORMAS](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/java/de/symeda/sormas/api/Disease.java) can be configured.  The following list serves as reference:
+
+Nr | Disease Name | SORMAS Aggregate Display | SORMAS Case-based Display
+-- | -- | -- | --
+1 | ACUTE VIRAL HEPATITIS (AVH) | X |  
+2 | ACUTE FLACCID PARALYSIS (AFP) |   | X
+3 | ANTHRAX |   | X
+4 | BURULI ULCER | X |  
+5 | CHOLERA |   | X
+6 | CONGENITAL RUBELLA |   | X
+7 | CORONA VIRUS (COVID-19) |   | X
+8 | CEREBROSPINAL MENINGITIS (CSM/MENINGITIS) |   | X
+9 | DENGUE |   | X
+10 | DIARRHEA WITH BLOOD (SHIGELLA) | X |  
+11 | DIARRHEA WITH DEHYDRATION (<5) | X |  
+12 | DIPHTERIA | X |  
+13 | EBOLA VIRUS DISEASE (EVD) |   | X
+14 | GUINEA WORM |   | X
+15 | HUMAN IMMUNODEFICIENCY VIRUS (HIV) | X |  
+16 | INFLUENZA_A |   | X
+17 | LASSA |   | X
+18 | LEPROSY | X |  
+19 | LYMPHATIC FILARIASIS | X |  
+20 | MALARIA | X |  
+21 | MATERNAL DEATHS | X |  
+22 | MEASLES |   | X
+23 | MONKEYPOX |   | X
+24 | NEONATAL TETANUS | X |  
+25 | NON-NEONATAL TETANUS | X |  
+26 | ONCHOCERCIASIS | X |  
+27 | PERINATAL DEATHS | X |  
+28 | PERTUSSIS | X |  
+29 | PLAGUE |   | X
+30 | POLIO |   | X
+31 | RABIES (HUMAN) |   | X
+32 | RUBELLA | X |  
+33 | SCHISTOSOMIASIS | X |  
+34 | SNAKE BITE | X |  
+35 | SOIL TRANSMITTED HELMINTHS | X |  
+36 | TRACHOMA | X |  
+37 | TRYPANOSOMIASIS | X |  
+38 | TUBERCULOSIS | X |  
+39 | TYPHOID FEVER | X |  
+40 | UNDEFINED |   | X
+41 | UNSPECIFIED VIRAL HEMORRHAGIC FEVER (VHF) |   | X
+42 | YAWS ENDEMIC SYPHILIS | X |  
+43 | YELLOW FEVER |   | X
 
 SORMAS supports a wide range of diseases, and not all of those might be relevant to every SORMAS instance or might be used in a different context. As with features, configuring diseases is currently only possible directly in the database via the `diseaseconfiguration` table. All diseases have a default value for each of their properties that is applied when the respective database entry is empty.
 Changing these entries overrides that default value. Unlike with features, disease configurations are cached and therefore require you to restart the server before they are applied.
