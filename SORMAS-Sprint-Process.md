@@ -1,7 +1,7 @@
 ## Introduction
 The core development of SORMAS follows SCRUM as closely as possible. Development work is done in sprints that are usually three weeks long. These sprints start with a Planning where the development team decides, based on a list of priorities given to them, which issues are going to be implemented in the upcoming sprint, and it ends with a Review together with the main stakeholders, and usually the release of a new version.
 
-In order to ensure that new releases are properly tested and there is enough time to take care of necessary bugfixes, there is a feature freeze ahead of the release. Normally, the Review that ends the sprint is done on a Tuesday, and the feature freeze takes place on the Thursday before. We communicate our sprint schedule - e.g. feature freeze dates and any potential delays - via our [@SORMASDev](https://twitter.com/SORMASDev) Twitter account. Please make sure to follow it if you're doing development work for SORMAS to stay up to date.
+In order to ensure that new releases are properly tested and there is enough time to take care of necessary bugfixes, there is a feature freeze ahead of the release. Normally, the Review that ends the sprint is done on a Tuesday, and the feature freeze takes place on the Thursday before.
 
 ## Sprint Backlogs
 The issues that have been picked up for development in the current sprint are organised in two GitHub projects:
