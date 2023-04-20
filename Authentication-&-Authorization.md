@@ -49,7 +49,7 @@ SORMAS has a standard set of user roles with predefined user rights and also all
 
 ### User Creation
 
-User creation is done solely by the SORMAS Admin (see [Sormas User Rights](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/resources/doc/SORMAS_User_Rights.xlsx) for more details) trough the SORMAS UI.
+User creation is done solely by the SORMAS Admin (see [Sormas User Rights](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md#user-role-configuration) <!--https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/resources/doc/SORMAS_User_Rights.xlsx--> for more details) trough the SORMAS UI.
 
 * User creation is currently not exposed trough the REST API
 * When Keycloak is used a counterpart of the user is created in Keycloak as well. Matching is done based on the username.
