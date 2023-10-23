@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2023/10/23) Added the `FETCH_MODE` property to `EXTERNAL_MESSAGES`
 * (2023/01/27) Added the `MAX_CHANGE_DATE_PERIOD` property to `LIMITED_SYNCHRONIZATION`
 * (2022/08/23) Added `CASE_AND_CONTACT_BULK_ACTIONS`; Removed `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`; Added `SORMAS_TO_SORMAS_SHARE_CASES` and `SORMAS_TO_SORMAS_SHARE_CONTACTS`; Added new properties to `SORMAS_TO_SORMAS_SHARE_EVENTS`
 * (2022/06/17) Renamed `LAB_MESSAGES` and `SORMAS_TO_SORMAS_SHARE_LAB_MESSAGES`
@@ -165,6 +166,10 @@ Allows users to add additional tests (e.g. to document blood values) to samples.
 ### EXTERNAL_MESSAGES
 
 Enables/disables automatic (nightly at 1:35 am) and manual receiving, as well as manual processing of external messages e.g. from an external laboratory information and management system.
+
+>**Supported Properties**  
+>
+>`FETCH_MODE`: If enabled, external messages have to be manually fetched by the user. If disabled, external messages are pushed to SORMAS through a ReST endpoint. *Expected values:* true, false
 
 *This feature requires the SAMPLES_LAB feature to be enabled*
 
