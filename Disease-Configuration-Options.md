@@ -64,6 +64,7 @@ The following fields can be configured. If a field is not in defined the default
 * Boolean **`extendedClassification`**: Use dedicated fields for clinical, epidemilogical and laboratory confirmation to classify a case.
 * Boolean **`extendedClassificationMulti`**: Only relevant when extendedClassification is used. When this is set to false another field called "basis for confirmation" is used to define which of the three confirmation fields is relevant for the classification.
 * String **`ageGroups`**: Only relevant for primary disease that are enabled for case surveillance. Define age groups to be used for aggregated reporting, as described below.
+* Integer **`automaticSampleAssignmentThreshold`**: When a new external message is sent to the system and automatically processed, and a case is found for which the person is unambiguously identified as the same person as the one in the message, if the sample collection date of this case falls into this threshold (defined in days), the sample and pathogen test from the external message are automatically associated with that case instead of a new one being created.
 
 ## Age group formatting
 
