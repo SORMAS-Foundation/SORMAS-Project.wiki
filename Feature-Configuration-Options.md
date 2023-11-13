@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2023/11/13) Added the `HIDE_JURISDICTION_FIELDS` property to `CASE_SURVEILANCE`
 * (2023/10/23) Added the `FETCH_MODE` property to `EXTERNAL_MESSAGES`
 * (2023/01/27) Added the `MAX_CHANGE_DATE_PERIOD` property to `LIMITED_SYNCHRONIZATION`
 * (2022/08/23) Added `CASE_AND_CONTACT_BULK_ACTIONS`; Removed `SORMAS_TO_SORMAS_SHARE_CASES_WITH_CONTACTS_AND_SAMPLES`; Added `SORMAS_TO_SORMAS_SHARE_CASES` and `SORMAS_TO_SORMAS_SHARE_CONTACTS`; Added new properties to `SORMAS_TO_SORMAS_SHARE_EVENTS`
@@ -59,7 +60,9 @@ Enables/disables the case surveillance module that is the core of SORMAS and is 
 
 >**Supported Properties**  
 >
->`AUTOMATIC_RESPONSIBILITY_ASSIGNMENT `: Toggles whether or not users are automatically set as responsible users of cases. *Expected values:* true, false
+>`AUTOMATIC_RESPONSIBILITY_ASSIGNMENT`: Toggles whether or not users are automatically set as responsible users of cases. *Expected values:* true, false
+>
+>`HIDE_JURISDICTION_FIELDS`: If enabled, allows users to set a default region, district, and community for the server, and hides jurisdiction fields from cases and locations. Default values will be automatically used instead. **Might have unexpected side effects on other feature modules, e.g. contact tracing or event surveillance, and should only be used on systems exclusively used for case surveillance.** *Expected values:* true, false
 
 ### CLINICAL_MANAGEMENT
 
