@@ -1,3 +1,5 @@
+## Disease list
+
 **Important**: At this point only diseases that are already [defined in SORMAS](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/sormas-api/src/main/java/de/symeda/sormas/api/Disease.java) can be configured.  The following list serves as reference:
 
 Nr | Disease Name | SORMAS Aggregate Display | SORMAS Case-based Display
@@ -45,6 +47,8 @@ Nr | Disease Name | SORMAS Aggregate Display | SORMAS Case-based Display
 41 | UNSPECIFIED VIRAL HEMORRHAGIC FEVER (VHF) |   | X
 42 | YAWS ENDEMIC SYPHILIS | X |  
 43 | YELLOW FEVER |   | X
+
+## Disease Fields
 
 SORMAS supports a wide range of diseases, and not all of those might be relevant to every SORMAS instance or might be used in a different context. As with features, configuring diseases is currently only possible directly in the database via the `diseaseconfiguration` table. All diseases have a default value for each of their properties that is applied when the respective database entry is empty.
 Changing these entries overrides that default value. Unlike with features, disease configurations are cached and therefore require you to restart the server before they are applied.
