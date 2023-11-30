@@ -1,6 +1,7 @@
 This is a list of feature configurations that can be edited in the database to customize the modules used in SORMAS and the way the system is operating. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2023/11/30) Added `EXTERNAL_EMAILS`
 * (2023/11/13) Added the `HIDE_JURISDICTION_FIELDS` property to `CASE_SURVEILANCE`
 * (2023/10/23) Added the `FETCH_MODE` property to `EXTERNAL_MESSAGES`
 * (2023/01/27) Added the `MAX_CHANGE_DATE_PERIOD` property to `LIMITED_SYNCHRONIZATION`
@@ -275,6 +276,10 @@ See [Archiving](https://github.com/hzi-braunschweig/SORMAS-Project/wiki/Archivin
 ### EDIT_ARCHIVED_ENTITIES
 
 Allows users with the respective rights to edit archived core entities.
+
+### EXTERNAL_EMAILS
+
+Enables creating and managing email templates that can be used to send emails to case, contact, event participant and travel entry persons.
 
 ### LIMITED_SYNCHRONIZATION
 
