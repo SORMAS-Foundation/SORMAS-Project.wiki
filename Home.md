@@ -20,6 +20,7 @@ Welcome to the SORMAS GitHub Wiki!
 * [Archiving](./Archiving)
 * [Manual & Automatic Deletion](./Manual-&-Automatic-Deletion)
 * [Duplicate Detection Mechanism](./Duplicate-Detection-Mechanism)
+* [Automatic Lab Message Processing](./Automatic-Lab-Message-Processing)
 
 ## Development Guides
 * [Development/Review Checklist](./Development-and-Review-Checklist)
