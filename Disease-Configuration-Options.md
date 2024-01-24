@@ -49,6 +49,8 @@ Nr | Disease Name | SORMAS Aggregate Display | SORMAS Case-based Display
 43 | YAWS ENDEMIC SYPHILIS | X |  
 44 | YELLOW FEVER |   | X
 
+This is based on the Integrated Disease Surveillance and Response (IDSR) 2018 recommendation list - https://iris.who.int/bitstream/handle/10665/325015/WHO-AF-WHE-CPI-05.2019-eng.pdf?sequence=1.
+
 ## Disease Fields
 
 SORMAS supports a wide range of diseases, and not all of those might be relevant to every SORMAS instance or might be used in a different context. As with features, configuring diseases is currently only possible directly in the database via the `diseaseconfiguration` table. All diseases have a default value for each of their properties that is applied when the respective database entry is empty.
