@@ -49,7 +49,7 @@ All of these feature configurations can be used to completely enable or disable 
 
 ### AGGREGATE_REPORTING
 
-Enables/disables the mSERS module that allows to collect the numbers of cases for diseases for which case-based surveillance has been disabled.
+Enables/disables the Aggregate module that allows to collect the numbers of cases for diseases for which case-based surveillance has been disabled.
 
 ### CAMPAIGNS
 
