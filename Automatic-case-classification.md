@@ -1,6 +1,5 @@
 Below you have the 2 separate description on how the case classification mechanism works on Luxemburg compared to other servers. 
  - the “caseClassificationCalculationButton” is currently visible only on German servers.
- - the red italic rows represent additional logic to what we have for Luxembourg.
 
 **Case classification description for all servers except Luxembourg**
 - there are 2 fields where the case classification value is stored
