@@ -1,7 +1,7 @@
 Below you have the 2 separate description on how the case classification mechanism works on Luxemburg compared to other servers. 
  - the “caseClassificationCalculationButton” is currently visible only on German servers.
 
-**Case classification description for all servers except Luxembourg**
+## Case classification description for all servers except Luxembourg
 - there are 2 fields where the case classification value is stored
   - systemCaseClassification
   - caseClassification (this value is seen in UI by the user)
@@ -21,7 +21,7 @@ Below you have the 2 separate description on how the case classification mechani
 - if the user is not satisfied with the automatic case classification value can go and change it manually but only of no other changes that would trigger changes in classification are made
 
 
-**Case clssification description for Luxembourg users:**
+## Case clssification description for Luxembourg users:
 - there are 2 fields where the case classification value is stored
   - systemCaseClassification
   - caseClassification (this value is seen in UI by the user)
