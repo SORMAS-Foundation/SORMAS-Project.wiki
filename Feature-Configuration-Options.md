@@ -309,7 +309,7 @@ By default this feature is disabled so users are managed in SORMAS and synced to
 If enabled, users are managed in the authentication provider and synced to SORMAS.
 > This feature requires the `authentication.provider.syncedNewUserRole` property to be set to the name of an existing role in SORMAS.
 >
-> See [Server Configuration Options](../Server-Configuration-Options#authentication) and [Server Setup Guide](https://github.com/SORMAS-Foundation/SORMAS-Project/blob/development/docs/SERVER_SETUP.md#synchronization-between-sormas-and-keycloak) for more details.
+> See [authentication server configuration options](../Server-Configuration-Options#authentication) and [synchronization between SORMAS and keycloak](https://github.com/SORMAS-Foundation/SORMAS-Project/blob/development/docs/SERVER_SETUP.md#synchronization-between-sormas-and-keycloak) for more details.
 
 ## Additional Features
 
