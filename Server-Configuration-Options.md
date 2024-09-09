@@ -298,6 +298,15 @@ Specifies whether server startup will trigger a user sync to Keycloak. Since thi
 *Default: false*  
 *Possible Values: true, false*
 
+**`authentication.provider.syncedNewUserRole`**
+
+Specifies what user role should be used as default for new users synced from the authentication provider (e.g. Keycloak).
+Must be set to the name of an existing user role in the database when the feature `AUTH_PROVIDER_TO_SORMAS_USER_SYNC` is active
+> See [AUTH_PROVIDER_TO_SORMAS_USER_SYNC](Feature-Configuration-Options#auth_provider_to_sormas_user_sync) and [synchronization betweensormas and keycloak](https://github.com/SORMAS-Foundation/SORMAS-Project/blob/development/docs/SERVER_SETUP.md#synchronization-between-sormas-and-keycloak) for more details.
+
+*Default: empty, meaning no user role*  
+*Possible Values: the name of any user role*
+
 ## Geocoding Service
 
 **`geocodingServiceUrlTemplate`**
