@@ -47,7 +47,7 @@
 
 **Bulk case classification**
 - Can be applied to multiple selected cases in a single operation
-- The user can only manually select one “case classification” which will be applied on all selected cases
+- The user can only manually select one “case classification” which will be applied on all selected cases. The automatic case classification cannot be trigger with the bulk approach.
 
 ## C. Other aspects of the “case classification” feature
 ### Case classification available options
