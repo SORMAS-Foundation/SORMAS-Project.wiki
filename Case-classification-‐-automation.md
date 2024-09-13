@@ -1,5 +1,5 @@
 # 1) Case classification feature description and activation guidance
-(this section does not describe the logic of the classification calculation, this is explained in a different section)
+(this section does not describe the logic of the classification calculation, this is explained in section 2))
 
 ## A. Automatic case classification
 ### Cumulative requirements for activation the automatic case classification feature:
