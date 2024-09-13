@@ -1,4 +1,4 @@
-# Case classification feature description and activation guidance
+# 1) Case classification feature description and activation guidance
 (this section does not describe the logic of the classification calculation, this is explained in a different section)
 
 ## A. Automatic case classification
@@ -59,7 +59,7 @@
 
 
 
-# Case classification calculation logic
+# 2) Case classification calculation logic
 
 Below you have the 2 separate description on how the case classification mechanism works on Luxemburg compared to other servers. 
  - the “caseClassificationCalculationButton” is currently visible only on German servers.
