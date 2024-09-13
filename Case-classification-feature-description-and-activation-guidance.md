@@ -5,8 +5,10 @@
 ### Cumulative requirements for activation the automatic case classification feature:
 **1)	Disease classification**
 -	In order to be able to trigger the automatic case classification the disease selected on the case **MUST** have classification rules
--	An indication for the user that classification rules exist is the presence of the **“Info”** button next to the “Case classification” field
-Currently the following diseases have case classification rules:
+-	An indication for the user that classification rules exist is the presence of the **“Info”** button next to the “Case classification” field in the case's main form. This button will trigger a pop-up window that shows the rules based on which the automatic classification is computed. The rules correspond for the case disease. 
+
+**Currently the following diseases have case classification rules:**
+
       - EVD (Ebola virus disease), 
       - CSM (Meningitis), 
       - LASSA (Lassa fever), 
