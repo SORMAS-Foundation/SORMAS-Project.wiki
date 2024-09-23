@@ -45,9 +45,9 @@ For each external system there is a dedicated adapter which converts the specifi
     - The external message type must not be **PHYSICIANS_REPORT** type **OR** the user should have **CASE_CREATE** and **CASE_EDIT** rights
   - ii.	Process flow
     - ### Lab message
-      -	Check disease – if missing user asked to continue or cancel
-      -	Get samples from the lab message (work with only one sample per message)
-      -	Pick or create person
+      -	**1.** Check disease – if missing user asked to continue or cancel
+      -	**2.** Get samples from the lab message (work with only one sample per message)
+      -	**3.** Pick or create person
         - If a matching person is found this person will be available to choose
           - Person similarity rules:
             - •	first name
@@ -62,16 +62,21 @@ For each external system there is a dedicated adapter which converts the specifi
           - if server configuration **duplicatechecks.nationalhealthidoverridescriteria** is set to true then a matching NATIONAL_HEALTH_ID overrides all other similarity criteria
           - each of the above fields are checked if they exist in the lab message 
         - Create new person or choose from duplicates found
-      - Choose next step from the following:
+      - **4.** Choose next step from the following:
         - Create new case
         - Create new contact
         - Create new event participant
         - Choose an existing case
         - Choose an existing contact
         - Choose an existing event participant
-      - Create new sample form
+      - **5.** Create new sample form
         - Fill the missing mandatory fields if the case
         - Add pathogen test if the case
         - Save and/or open the entity to which the sample is attached (e.g. case, contact, event participant)
       - Until save the flow can be canceled at any time
     - ### Physicians report
+    - it has the same flow like Lab message except point 4
+    - step 4 in the physicians report is the following
+      - **4.** Choose next step from the following:
+        - Create new case
+        - Choose an existing case
