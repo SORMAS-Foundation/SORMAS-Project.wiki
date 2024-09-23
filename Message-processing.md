@@ -75,7 +75,7 @@ For each external system there is a dedicated adapter which converts the specifi
         - Save and/or open the entity to which the sample is attached (e.g. case, contact, event participant)
       - Until save the flow can be canceled at any time
     - ### Physicians report
-      - it has the same flow like Lab message except point 4
+      - it has the same flow like Lab message except step 4
       - step 4 in the physicians report is the following
       - **4.** Choose next step from the following:
         - Create new case
