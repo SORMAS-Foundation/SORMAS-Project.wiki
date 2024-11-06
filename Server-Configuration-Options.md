@@ -1,6 +1,7 @@
 This is a list of options contained in the **sormas.properties** file that can be used to configure and customize SORMAS. If you want to learn more about how a SORMAS server can be customized, including an instruction on where and how to change these options, please have a look at the [Server Customization Guide](https://github.com/hzi-braunschweig/SORMAS-Project/blob/development/docs/SERVER_CUSTOMIZATION.md).
 
 ## Recent Changes
+* (2024/11/04) Changed *automatic case classification* property and added `negativeCovidTestsMaxAgeDays`
 * (2022/06/17) Changed example value for `interface.demis.jndiName`
 * (2022/03/25) Added `audit.logger.config`, `audit.source.site` and `sormas2sormas.districtExternalId`; Removed `daysAfterCaseGetsArchived` and `daysAfterEventGetsArchived`
 * (2022/03/04) Added `interface.patientdiary.tokenLifetime`, `map.tiles.url` and `map.tiles.attribution`
@@ -142,18 +143,36 @@ Dev mode allows administrators to use functionalities that are not intended for 
 *Default: false*  
 *Possible Values: true, false*
 
-**`feature.automaticcaseclassification`**
+**`caseClassification.ALL`**
 
-Determines whether cases are automatically classified according to a specific ruleset based on their disease. Please note that automatic case classification is not necessarily available for every disease.
+Configuration for case classification calculation for all diseases.
 
-*Default: true*  
-*Possible Values: true, false*
+*Default: MANUAL_AND_AUTOMATIC*    
+*Possible values: DISABLED, MANUAL, AUTOMATIC, MANUAL_AND_AUTOMATIC*
+
+**`caseClassification.{disease}`**
+
+Configuration for case classification calculation for specific diseases.
+
+*Default: taken from caseClassification.ALL*     
+*Possible Values: DISABLED, MANUAL, AUTOMATIC, MANUAL_AND_AUTOMATIC*
+
+>Examples:     
+>caseClassification.CORONAVIRUS=MANUAL_AND_AUTOMATIC     
+>caseClassification.CHOLERA=DISABLED
 
 **`daysAfterSystemEventGetsDeleted`**
 
 Number of days after which system events are deleted from the database. An example for a system event is the last date at which data from an external service was pulled.
 
 *Default: 90*
+
+**`negativeCovidTestsMaxAgeDays`**
+
+Number of days after which negative `CORONAVIRUS` pathogen tests and their samples are soft deleted
+
+*Default: not set, meaning no delete*      
+*Possible values: any integer representing the number of days*
 
 **`namesimilaritythreshold`**
 
