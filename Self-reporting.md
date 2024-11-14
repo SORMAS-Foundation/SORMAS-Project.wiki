@@ -14,10 +14,10 @@ Sormas system has created special user rights that are needed in order to be abl
    - Unprocessed
    - Processed
 
-Processing flow:
-1) In order to be able to process a Self report the investigation status must be set to "Completed"
-
 ## Processing flow:
+### 1) 
+     In order to be able to process a Self report the investigation status must be set to "Completed"
+
 ### 2a) Self report type: CASE
 	- the processing flow follows the same flow as the one for the lab messages
 	- the person is selected 
