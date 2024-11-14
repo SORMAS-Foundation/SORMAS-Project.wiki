@@ -14,6 +14,14 @@ Sormas system has created special user rights that are needed in order to be abl
    - Unprocessed
    - Processed
 
+**Minimum data required for importing self reports:**
+- self report type (CASE, CONTACT)
+- report date
+- disease
+- firstName
+- lastName
+- sex
+
 ## Processing flow:
 ### 1) 
      In order to be able to process a Self report the investigation status must be set to "Completed"
