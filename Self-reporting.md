@@ -28,8 +28,8 @@ Sormas system has created special user rights that are needed in order to be abl
 - the user must have "Self report process" rights
 - the investigation status of the self report must be set to "Completed"
 - the self report should not be processed already
-- the user must have Case creation and Case edit rights if they want to process a Case type self report
-- the user must have Contact creation and Contact edit rights if they want to process a Contact type self report
+- the user must have "Case_creation" and "Case_edit" rights if they want to process a Case type self report
+- the user must have "Contact_creation" and "Contact_edit" rights if they want to process a Contact type self report
 
 ### 2a) Self report type: CASE
 	- the processing flow follows the same flow as the one for the lab messages
