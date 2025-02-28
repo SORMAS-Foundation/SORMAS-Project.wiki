@@ -16,6 +16,10 @@ The most important module that is covered is the SORMAS backend.
 
 Related epic: https://github.com/hzi-braunschweig/SORMAS-Project/issues/7904
 
+**Encryption and security** - Sormas only provides an interface and log stream. Is up to the user of this data what tool they will use to consume this data. The data does not contain any personal information. Any other security concerns need to be addressed by the consumer of the stream of logs.
+
+**Storage details** - Sormas does not do any storage of the audit logs. The only thing that Sormas provides is a stream of audit logs.
+
 ### Setup
 Audit logging can be set up by setting the `audit.logger.config` property in the **sormas.properties** file to a path that points to a *[logback configuration](https://logback.qos.ch/manual/configuration.html)* file.
 
